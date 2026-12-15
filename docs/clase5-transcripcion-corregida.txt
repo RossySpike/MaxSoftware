@@ -1,0 +1,1089 @@
+================================================================================
+CÁTEDRA DE INGENIERÍA DE REQUISITOS - UNIVERSIDAD CATÓLICA ANDRÉS BELLO (UCAB)
+TRANSCRIPCIÓN TÉCNICA CORREGIDA: CLASE 5 (PROF. LÚCIA CARDOSO)
+Tema: Marcos Metodológicos del CVDS, Cascada Modificada, Iteración vs. Incremento y Control de Riesgos
+================================================================================
+
+Ok, chicos, vamos a quedar por cerrar la parte de los modelos metodológicos, ya estamos en casa, por favor, que están con los teléfonos, los guardan, etc.
+
+No como llegué al estándar, que en muchos casos ya aplicando metodología concreta que se incorpora después ya para mí, proceso de desarrollo de software (PDS).
+
+Pero obviamente cuando estamos en un proyecto siempre es importante decir base, esquema, que es el esquema, señores, recorrido entre las etapas.
+
+¿Cuáles etapas? ¿Cuáles vamos a recorrer, señores, las tres etapas de la fase 1?
+
+porque el mismo 3 ha presentado un 4, porque ya sabemos que la etapa 1 no es realmente una etapa, y está siempre fuera, porque si yo no logro tener una solución factible, nunca va a matar el proceso de desarrollo de eso, ¿ok?
+
+A pesar que si ya ustedes vieran más competidos, vieron que todos los modelos metodológicos comienzan, ¿no?
+
+O inicio, oportunidad, problema, etc. Pero ya lo estamos aplicando el contexto en el trabajo.
+
+Entonces si se acuerdan, cuando quitamos el ciclo de habilidades a las personas, que tuvimos la fase 1 y la fase 2, aquí teníamos las tres etapas.
+
+Aquí teníamos la otra etapa que era como si fuera la entrada, que está tratando de inicio, ok?
+
+que se lo vamos a pintar afuera y aquí como esta era una tablita había aquí algo que era sobre todo no es
+
+la esencia, sino el recurso y teníamos para la parte 1 como recurso fundamental la metodología
+
+¿por qué? porque nosotros tenemos que planificar el proceso ¿Qué es la planificación de las actividades, la hora, los roles, los entregables?
+
+¿Qué recursos o técnicas pueden potenciarnos a nuestro trabajo?
+
+Si no, si se acuerdan todo eso.
+
+Eso es precisamente lo que nos recomiendan las metodologías.
+
+Entonces, como tienen los contenidos, que es una metodología, un conjunto de actividades, hicimos con inicio, supuestamente.
+
+Nuestro estándar, ¿qué teníamos? Actividades.
+
+¿Qué más teníamos?
+
+técnicas a través de las técnicas en muchos casos tienen también normas mejores prácticas
+
+los estándares roles porque quien ejecuta el trabajo es también la planificación sino en el paso 3
+
+paso 2 y paso 3 en el sistema división del trabajo actividades técnicas
+
+que es una técnica, una forma documentada y validada de hacer un trabajo, ¿ok?
+
+Tenemos la división del trabajo ahí de otra vez, no tenemos que encontrar la rueda.
+
+Entregable, ¿qué es el entregable?
+
+El punto de control que nos permite a nosotros decir, estoy listo para comenzar, la próxima etapa, ¿ok?
+
+¿Ok? Los problemas como te indican y entonces aquí eso es lo que es una metodología, es un conjunto de actividades, de técnicas, de herramientas, porque parece que es la metodología y entonces son los recursos para la técnica, ¿no?
+
+A veces tenemos una técnica muy buena, pero si no tuvimos los recursos para aplicar la técnica, tenemos un problema, ¿ok?
+
+La metodología normalmente se recomienda las actividades, el rol, la técnica, las herramientas, las normalidades de los señores.
+
+¿Sí?
+
+¿Y para qué vamos a utilizar todo eso?
+
+Para lo que dijimos, para que nos ayude la metodología para iniciar y ejecutar.
+
+el proceso de desarrollo de software (PDS), ¿ok?
+
+Entonces, por ejemplo, el plan general del proyecto no lo puedo hacer antes de tener mi marco metodológico, entonces, por eso es que las metodologías cobran fuerza aquí.
+
+Yo digo que uno va a lograr un proceso de desarrollo de software (PDS) solo con el campo.
+
+¿Voy a meter a la rueda?
+
+No, ya tengo mucho sustento para armar eso.
+
+¿Ok? Cuando ustedes revisan los contenidos, si ya lo revisaron, vieron que a veces lo que tienen son modelos, ¿ok?
+
+Entonces obviamente hay una diferencia entre el modelo y el modelo y la metodología.
+
+La metodología no necesariamente tiene todos los elementos que nombré, pero sí tiene una gran cantidad de esos elementos, ¿ok?
+
+los modelos normalmente lo que proponen es el esquema del proceso de desarrollo de software (PDS) ok, si se acuerdan entonces
+
+nuevamente el marco de trabajo que tiene modelo, metodología de sustento al esquema ¿no? ¿cómo vamos a hacer el recorrido entre
+
+la etapa? ¿no hay que entrar en etapas, señores.
+
+Todo proceso de desarrollo es una cascada.
+
+Es una cascada.
+
+Es una cosa que agarrar.
+
+Y tengo tres etapas. Esas tres etapas siempre son las que yo voy a seguir.
+
+Pero hay ciertas adaptaciones que yo puedo hacer al recorrido de esas tres etapas. Y eso es lo que
+
+el esquema del proceso de desarrollo de software para el proyecto o lo que sería el esquema del proceso de desarrollo de software a nivel de visión de una empresa de desarrollo de software.
+
+Y el tercer elemento, ¿cuál es la descripción de las actividades que se llevan a cabo en cada una de esas etapas adaptadas a nuestro trabajo?
+
+Yo no sé que jamás he sido definido requerimientos, pero yo no voy a poner.
+
+¿Qué hagan antes de definir requerimientos?
+
+No tendría que poner definir un requerimiento para la actividad tal cual que voy a poner.
+
+Bueno, tengo que hacer la declaración.
+
+Ok, pues, modelo metodológico, normalmente lo llaman para que la declaración es que no.
+
+Pero tengo más.
+
+Ya aquí tienen que comenzar a tener criterios, señores, porque muchas cosas.
+
+Cualquiera sin venta, ¿no?
+
+La mujer.
+
+El mujer.
+
+El mujer.
+
+La mujer.
+
+La mujer.
+
+La mujer.
+
+¿Qué es lo que tenemos?
+
+¿Marie?
+
+Wow.
+
+Tiene un proceso intelectual súper profundo.
+
+Se dedicó a inventar la rueda del proceso de desarrollo de SOPA.
+
+Entonces, inventó su infinito.
+
+Y lo que tenemos en el proceso de desarrollo de SOPA fue un hombre.
+
+¿Ok?
+
+Entonces, ahí no hay ningún invento.
+
+No hay ninguna cosa nueva.
+
+Yo veo internet, comienzo a buscar, ¿se acuerdan que en principio se me dice que hablamos criterios para la referencia, lo que es geográfica, ¿no?
+
+Tras habilidad, no respetivo.
+
+Porque, por ejemplo, yo agarro y mirar, es una cosa que me dio la atención.
+
+Entonces yo voy a usar una metodología evolutiva y iterativa.
+
+Wow, perfecta bien.
+
+Ok, entonces, no, no, si no, entonces, no, si le damos a esto, como si fueran dos cosas diferentes, no tengo ni idea de lo que estoy utilizando, me explico, que a eso es don José, wow, también, aquí, no tengo que poner un nombre propio, con decir que yo estoy siguiendo, pues esto ya está en el software estándar, ya tenemos que, aquello, ¿cuál es el nombre de datos?
+
+Análisis, diseño global e implementación.
+
+¿Ok?
+
+Y así es como nosotros estamos en un conjunto.
+
+¿Qué podemos hacer con unitar?
+
+Obviamente yo puedo agarrar y decir, lo puedo agarrar con texto de una empresa o en un proyecto y decir, utilizo la metodología TAC.
+
+Cuando yo lo declaro así, ¿qué implica?
+
+Que yo sigo todo lo que me da esta metodología.
+
+¿Me explico? O sea, si ella compone actividades, yo voy a aplicar las actividades.
+
+Si ella tiene errores, yo voy a utilizar los errores.
+
+O sea, estoy diciendo que esa es mi base completa y no tengo ninguna adaptación.
+
+Simplemente era la vez y nacido.
+
+¿Cómo lo puedo combinar? Yo puedo decir, yo de la metodología tal, voy a utilizar la técnica tal.
+
+¿Cómo la recomiendan la metodología?
+
+¿O voy a generar el entregable como esta metodología lo propone?
+
+¿Me explico?
+
+Y eso completamente vale.
+
+Entonces uno arma su combinación de sustento metodológico.
+
+Lo que tiene sentido es, voy a combinar entrega presentada con cartada y entrega evolutiva.
+
+y la entrega por etapas ya tiene una cascada, y la entrega evolutiva ya tiene una cascada.
+
+¿Qué voy a combinar?
+
+Hay que hacer un recorrido lineal utilizando la entrega evolutiva, señores, el proceso de desarrollo de ojos en las tres primeras etapas.
+
+Tómate por el inicio, ¿no?
+
+Ahí sigue a todo el inicio.
+
+Análisis y diseño global tiene que ser lineales.
+
+¿Está bien, verdad?
+
+O sea, buscar realmente el fundamento.
+
+Tengo metodologías comerciales.
+
+Señores, ninguna metodología del desarrollo de sol va a inventar algo diferente de los dos modelos clásicos combinados.
+
+Y la mayoría no tiene los dos modelos que han sido combinados, solamente tienen la campana.
+
+Y eso es básicamente lo que van a mirar, pero uno hace más hincapié de los aprendedores.
+
+Otro hace más hincapié entregarles de planificación, como en el caso de Scrum, por ejemplo.
+
+¿como es una metodología de vigencia, marquete, de estandolos, ok?
+
+Pero está enfocado a la aplicación de esta vigencia en un tono y un proyecto de desarrollo, ok?
+
+Pero eso básicamente, entonces yo ocupo, pero lo que yo no puedo decir, mi proyecto está sustentado La única expresión es el club, no debe sentir el espacio de la naturaleza, pero vamos a hablar un poquito del enfoque AGI.
+
+El enfoque AGI apoya a la implementación.
+
+Cualquier metodología de trabajo AGI está netamente enfocada a la implementación.
+
+Si ya definimos que llegamos a la implementación, si no tenemos una oportunidad a análisis y diseño global, no podemos.
+
+Y entonces tengo que utilizar los recursos para diseño, ¿ok?
+
+Yo soy un poquito no necesaria la vida, no me acuerdo.
+
+Ok.
+
+Luego, modelo clásico, señores, clásico no es capaz de poner.
+
+lo que se convierte en clásico es la base para determinar hasta que alguna cosa se convierte en clásico, ¿me explico? Esa es la diferencia. ¿Cuáles son los dos modelos clásicos? Obviamente es fundamental, o sea, es que se centra el proceso en la estructura, en cómo se divide el proceso en etapas, en cómo el recorrido de un proceso siempre lineal, se acuerdan señores que es un proceso, un conjunto de actividades, una forma mental en una salida, en una frecuencia
+
+determinada, entonces obviamente el modelo que hace con por excelencia es el desarrollo Y ahí nadie puede empezar en una rueda diferente de ellos.
+
+Esa evolución del modelo fotogológico que ustedes ven ahí un poquito desde el punto de vista del niño.
+
+No sé si se acuerdan en algún momento, a algún momento le suena, cuando yo les hablaba de las eras de los sistemas de información y entonces, y al principio había un rigor metodológico mucho más profundo, o sea, el empresario de los ojos fregaba mucho más la documentación formal que la construcción rápida del recurso, ¿por qué?
+
+Porque había recursos diferentes y era muy importante documentar muy completo informalmente porque no volvieron a tener ninguna referencia de todo.
+
+Entonces, obviamente hubo un momento en la realidad de los sistemas de información donde era muy, muy relevante la generación de documentación que tomaba mucho más tiempo el sistema, ¿ok?
+
+Y entonces de ahí comenzamos a tener una aplicación no tan rigurosa porque la cascada como modelo absoluto no es tranquilaria, sino que ponga la cascada como modelo absoluto en el tema, no tiene fin, y queda la premisa que yo no avanzo hasta que yo no tengo perfecto en el campo anterior, entonces obviamente esa estructura no es una aplicación central, y entonces es una tremenda ignorancia o para reconocimiento profesional
+
+y el nombre de estos que nosotros intentamos la cascada.
+
+Se ven así como que le estoy poniendo un nombre que me parece bonito y con el nombre de los otros.
+
+Esos modelos, oye, esos modelos que son desastratadas, modificadas básicamente, se centraron en los dos.
+
+Esto hacía, como les decía, etapa uno, perfecta, en que ir a la siguiente forma.
+
+¿Me explico? Y como esto está perfecto, nosotros siempre avanzamos hacia el futuro.
+
+¿Me explico? Y pues no tiene sentido que yo hable de un retroceso, ¿ok?
+
+No tiene sentido, porque esto no va a ser, ¿ok?
+
+Nada está modificada, ya cualquier esquema, ejercicio de vida que ha recorrido en esta etapa.
+
+Obviamente tiene dos cosas.
+
+Una, que yo siempre puedo retomar a la etapa inmediatamente anterior de las tres primeras, señores.
+
+Por eso, cuando estamos en la implementación, si me regreso justo, estamos comenzando a tener problemas.
+
+Lo explico, de eso yo soñé, es automático, no tengo que dar ninguna explicación.
+
+Y lo otro, y que es completamente realista en el plan, cuando nosotros hacemos el plan, Podemos tener actividades solapadas, o sea, actividades que están en el caso 1, actividades de capa 2 que se estén haciendo en 4.
+
+¿Ok? Eso básicamente es lo que fue metodógicamente documentado en esas cascadas modificadas, que yo puedo retornar y que voy a tener en la realidad actividades.
+
+¿Ok?
+
+Estamos definiendo requerimientos, ya podemos ir haciendo parte de la arquitectura, o sea, podemos verla siempre en el uso de actividades en paralelo.
+
+Lo que no podemos, señores, es hacer en paralelo, inicio, pues nada más.
+
+Porque si hacemos paralelo, inicio, como hay que buscar que lo dejamos de hacerlo, Tartando tiempo, implicando recursos, compromiso, rechazo, etc.
+
+Eso es lo que tenemos nosotros que ya está claro de cómo debe ser la planificación.
+
+O sea, se debería hacer el tratado, el inicio, análisis, el centro, y comenzar a hablar de interacciones.
+
+Es que, corre, aunque tú puedes tener interacciones también diciendo yo, ¿puedes tener interacciones?
+
+¿Y cuál sería un ejemplo de los dos interacciones?
+
+Es que las interacciones van a venir de cómo tú vas a dividir el trabajo, entonces yo puedo dar un ejemplo concreto que va a tener que ver con el trabajo, lo primero que tenemos que saber es quién es la interacción, ¿ok?
+
+La modesta aquí, señores, ¿cuál es el otro modelo clásico?
+
+¿El modelo en otro tipo o en el final?
+
+Bueno, entonces, el proceso se rola en su otro, se centra en la cascada y el modelo en espiral.
+
+¿Qué estoy diciendo, señores?
+
+Son modelos, modelos.
+
+Lo que me están mostrando es cómo hacer el recorrido.
+
+Pero el modelo no tiene actividad grande, no tiene labores, ¿me explico?
+
+Eso fue 300 a nivel de documentación de partícula a lo largo de la evolución de la desarrollación.
+
+¿Ok?
+
+Luego tengo la metodología de cartagüe.
+
+Vamos a la metodología, es un modelo metodológico.
+
+Es fácil de saber si está de referencia para saber que todo va a venir centrado en la semana.
+
+¿Sí? ¿Me seguiría ahí?
+
+La cascada tiene un recorrido lineal.
+
+Entonces, en hoy, ¿qué es lo que tenemos que saber en nuestro tema?
+
+¿Cómo es el recorrido entre las casas?
+
+¿Cuál es el alternativo de recorrido tenemos?
+
+Lineal o evolutivo.
+
+El ego antiguo también se llama iterativo.
+
+Entonces yo puedo recorrer algo de manera lineal, secuencial, o recorrer algo de manera iterativa.
+
+Hay unas iteraciones que se llaman iterativos y dos.
+
+Todo incremento en una iteración, no toda iteración en una.
+
+¿Estamos claros, señores?
+
+Y una pregunta, ¿es valio usar para algunas etapas la cascada y para otras el evolutivo...?
+
+¿No tiene sentido que tú uses la cascada para alguna etapa, porque la etapa es una sola?
+
+O sea, ¿en qué va a usar la cascada?
+
+un ejemplo de decir que en inicio vamos a usar el cascaba.
+
+No tiene sentido, eso es lo que te estoy diciendo.
+
+La cascaba es cómo recorrer y dar la etapa.
+
+Inicio de una etapa, ¿qué cascaba va a tener en el mismo tiempo?
+
+Inicio de una etapa, ¿cómo se divide una etapa?
+
+En procesos o actividades.
+
+¿Cómo se divide la etapa al inicio?
+
+En cinco actividades.
+
+¿Cómo es el recorrido de esa misma actividad?
+
+Porque solamente es ideal.
+
+¿Cómo eso son tareas o pasos más fijos?
+
+O de brillantes días.
+
+¿Está con un perclado?
+
+Sí, este es el perclado de nosotros.
+
+Eso.
+
+La cascada, lo que te va a mostrar es un recorrido grande.
+
+Y al hablar de cascada, ¿cómo?
+
+Al hablar de cascada, estoy hablando siempre de un recorrido secuencial.
+
+Y si ustedes se acuerdan de la definición, todo proceso tiene uno, secuestro.
+
+Y si se acuerdan de la separación, ¿cómo diríamos un sistema?
+
+Partes.
+
+Pero entre las partes tú no tienes por qué definir un recorrido.
+
+Me explico, si vamos a la descomposición que habíamos hablado antes.
+
+Pero en la parte de un sistema tenemos procesos, señores.
+
+Y los procesos se dividen en actividades.
+
+Y cada actividad se divide en tareas o pasos.
+
+El proceso siempre tiene un recorrido lineal.
+
+En conclusión, todo un proceso.
+
+Aquí está el fundamento, lo explico.
+
+Ahí es donde eso es lo que realmente tenemos que tener de significar eso.
+
+Siguiendo un poco la pregunta de mi compañero, entonces yo lo que pudiese hacer en un proyecto sería usar los datos de todas las etapas, sino en una cantidad de etapas, aplico cascadas y después por ejemplo al final en la implementación hago iteraciones, eso se puede hacer, ¿no?
+
+Y también pueden tener otras cosas más que ya vamos a ver.
+
+Bueno, estamos claros aquí, señores.
+
+Un incremento, cualquier incremento en una iteración.
+
+No toda iteración en un incremento.
+
+Y entonces cuando ustedes vean, cualquier modelo va bien, dice que es iterativo-incremental.
+
+Eso es entender lo que quiere decir.
+
+Lo que quiero decir es que todo un modelo ágil es iterativo.
+
+El resultado de cada iteración es código.
+
+Y por eso que le estoy diciendo que es incremental, pero eso no es el incremento este que nosotros estamos hablando.
+
+O que el incremento es una versión funcional de una aplicación informal.
+
+¿Ustedes hacen otra cosa? Muy diferente.
+
+Un incremento de un modelo ALE en una semana, señores criterios, debe experimentar.
+
+¿Ustedes creen que en una semana ustedes van a tener un código funcional?
+
+Entonces, ¿está entendiendo qué significa que el modelo A le diga iterativo-incremental?
+
+Es que el resultado de cada iteración tiene que ser algún componente pequeñito, un servicio de código.
+
+O sea, lo que me está obligando es que el resultado de cada iteración es código.
+
+¿Qué es una iteración, señores, un sitio que tiene que tener un producto tangible libre?
+
+¿Cuáles son los productos tangibles de la iteración?
+
+Cualquier cosa, puede ser documento, puede ser la preparación de un buen especialista que no tiene conocimiento, tal y no me explico.
+
+Toda iteración tiene que tener un resultado tan libre.
+
+Pero el resultado de las interacciones no siempre son códigos.
+
+Cuando nosotros tenemos como resultado códigos y el código es de valor para el cliente.
+
+Señores, ¿qué es un código de valor para el cliente?
+
+¿Se está bien programado?
+
+¿Qué es un código de valor?
+
+Bueno, es algo que no va a usar, no explico, entonces si yo tengo todas las pantallas de los implementados, no hay ningún código de valor, por ejemplo, que no va a hacer nada conectarse, ¿verdad?
+
+Cuando el código es de valor para el cliente, quiere decir que yo comienzo a tener versiones que ya pueden estar siendo utilizadas.
+
+Y esas versiones que Juan está siendo utilizadas son de los instrumentos.
+
+¿Ok?
+
+No es el modelo A, el instrumento del recorrido del proceso de desarrollo.
+
+O sea, yo tengo iteración, y hice un corte, pero no vamos a poder usarlo, ¿eso es simplemente o iteración?
+
+Es simplemente o iteración.
+
+Ya yo tengo una versión usada, yo no voy a mi iteración, ya me entiendo.
+
+Es correcto. Y eso es la práctica en lo que es la versión.
+
+¿Qué compras tú? Versiones de una aplicación.
+
+versión de Windows ¿qué es lo que quiero decir?
+
+porque el desarrollo tecnológico crea versiones y las versiones son las que vas al mercado ¿me explico?
+
+pero ¿qué significa que el incremento?
+
+¿qué significa un incremento en hispanol?
+
+si no me cante ya ¿qué significa que suma, verdad?
+
+no es un cambio radical quiere decir que la versión 1 tenía una funcionalidad la versión 2
+
+mantiene la funcionalidad del I, eso es como el gestatorio formal, eso.
+
+Porque si tú comienzas a hacer otra cosa y cambias a los seis meses y lo que tú hace ¿Qué pasa cuando las compañías lanzan versiones que no son versiones?
+
+son muy buenas, y van un poquito. ¿Y por qué las lanzan? Porque tienen algún objetivo de mercadeo, de competencia, de estrategia. ¿Y qué creen que hacer? Lanzar muy rápido la congresión. ¿Qué van a aprender? Tire de montar integraciones. ¿Ok? Ahora, si yo Yo tengo 5 versiones de Office, señores, yo no puedo esperar a la primera versión de Office, era para documentos, la segunda era para correo electrónico y la tercera ahora es para mercadeo en redes sociales.
+
+Esa no es versión de una aplicación, me explico.
+
+Por eso que se llaman instrumentos, porque cada instrumento da tu valor.
+
+El lanzo se usa, tengo el producto de valor, pero mi diseño original me permitió ver una cantidad de requerimientos que no implemente todo de una vez.
+
+¿Me explico? La siguiente cuestión es para ir incorporando los requerimientos que estaban pendientes.
+
+Entonces, ustedes tienen otro concepto, es que todo recorrido que sea incremental requiere priorizar los requerimientos.
+
+Y las iteraciones vienen de esa priorización.
+
+Muchas veces esa priorización no solo me sirve para iteraciones, sino me sirve para largo plazo definir cuántas versiones.
+
+Me voy a centrar en la primera, me explico, pero ya mi proyecto a mediano plazo ya tiene como un recorrido versionado.
+
+No, no explico, pero el esfuerzo de eso ya no lo mete con la primera versión, no, porque cuando llegas a la primera versión muchas cosas pueden pasar en la realidad, entonces yo no me puedo bajar a planificar con muchos detalles la segunda versión, porque simplemente si yo tengo que hacer como los minutos, la historia, no, el escritor ya tuvo que haber pensado en cómo lo iba a dividir, etc., tiene que tener un marco de la historia completo para avanzar, El primer libro que debería tener un impacto importante, dependiendo de la acertación tal, puede ser que yo cambie alguna cosita para lo que me mostro en un libro.
+
+Esa es la misma idea de los esquemas de cosas.
+
+Entonces, a nivel de proyectos señores, el esquema, el esquema puede ser ya cualquier cosa, no cualquier cosa porque sea cualquier cosa.
+
+en cualquier comunicación, y entonces yo pudiera tener un tremendo ciclo, vamos a hacer una flechita, que yo voy a llamar incremento 1, y aquí tengo otro gran ciclo, que ya no tiene flechita, ok, que yo voy a llamar incremento 2.
+
+Y estoy pintando aquí realmente que mi solución ya en lo que yo estoy contemplando, tengo una versión 1 y una versión 2.
+
+Aquí, al ejemplo, fíjense, están los dos círculos aquí, con una instalación en un círculo, o sea, en un círculo, tiene que terminar en un producto o en algo, ¿no?
+
+¿Cuál es el producto de aquí?
+
+Pero podría ser en la versión 1, yo no sé, que ya también te explico, pero la versión 1 es el producto que hace el cierre del incremento.
+
+Y tengo una versión de tiempo.
+
+Seis meses.
+
+El horizonte del proyecto concreto era de dos años.
+
+Se están dando cuenta de este plan, señores.
+
+Seis meses y la versión uno.
+
+De repente tengo la versión dos para un año.
+
+Y de acuerdo a otro.
+
+O tengo un incremento tres, dos.
+
+¿Están viendo plan del proyecto?
+
+Aquí afuera, ¿qué hay?
+
+Porque este inicio es a donde yo identifique este proyecto como un todo.
+
+Pero aquí viene a donde me voy a centrar en mis primeros seis meses en este producto.
+
+No me aplico y es aquí a donde yo digo que yo no tengo que trabajar con la planificación detallada ahorita, sino que ya yo tengo ideas de qué voy a dejar para esta versión.
+
+Y entonces aquí a ver lo que voy a aprender.
+
+¿Qué viene después del inicio?
+
+La del inicio.
+
+Y aunque yo lo pinta como lo de vida, siempre me toma ningún ciclo, ¿no?
+
+y voy después de analizar el diseño global.
+
+Siento que miente, lo que yo puedo poner aquí es esto de las flechitas que nos implica de lo que les estaba diciendo hace un rato, ¿no?
+
+Que es el campo de la calcada, que son el otro de los procesos y tener aquí igual impacto, ¿ok?
+
+Y después del diseño global, ¿cuál es el nivel?
+
+Ah, pero resulta que mi implementación aquí, yo voy a hacer la etapa, así es como si fuera la etapa, ¿ok?
+
+Y aquí adentro yo tengo, ah, ahora sí, tres rueditas.
+
+Entonces tengo ruedita uno, si miren la flechita, voy para la ruedita dos, y otra flechita que va para la ruedita tres.
+
+Y esta ruedita va aquí con mi producto.
+
+¿Qué son estas tres rueditas, señores?
+
+Tres iteraciones.
+
+Iteraciones, ¿no?
+
+Incrementos.
+
+Iteración.
+
+Entonces, mi iteración uno, mi iteración dos, y mi iteración tres.
+
+¿Qué va a salir aquí?
+
+¿También la implementación, señores?
+
+¿Qué es lo que va a salir aquí de la primera iteración?
+
+¿Documentos?
+
+¿Qué va a salir aquí?
+
+Un prototipo funcional, que no lo vemos una vez, ¿sí?
+
+Y porque yo tengo una implementación iterativa, prototipo 1, prueba, uso, uso, hablo potencial, y se mejora, se valida, vuelvo a la segunda iteración, incorporo los cambios que tenga que hacer, Segundo prototipo, antes de que llego la tercera iteración, yo debería tener mi producto como tal.
+
+Esa es una sustitución por la cual yo puedo tener una etapa de implementación y creatividad.
+
+También pudiera tener, eso va a depender de lo que puede ser, te pongo un ejemplo de que me explico.
+
+Lo que tengo que entender es por qué esto a mí me está sirviendo, porque pito tres iteraciones y voy a tener un solo producto, eso no tiene ningún sentido, ¿no?
+
+Porque tuvo que haber habido el prototipo 1, tuvo que haber sido probado y yo tuve que haber incorporado a algún cambio,
+
+porque si no, no voy a hacer un nuevo iterativo.
+
+Simplemente estoy codificando y tengo un resultado de un año.
+
+Y esto que estoy explicando no tiene ningún sentido.
+
+También puede ser Y aquí, rueditas, ¿qué quiere decir las rueditas así? Una no depende de la otra, me explico, son tres iteraciones, cada una tiene un resultado, pero entre ellas lo que se está haciendo en cada una no tiene ningún impacto en los demás.
+
+Y entonces el resultado de esta iteración va a un componente, el resultado de esta iteración da a otro componente y el resultado de esta iteración da a otro componente.
+
+Eso es lo que quiero decir aquí cuando usted la repita simple, el chiste de la matricula, el chiste de la matricula, el chiste de la matricula, ¿cuál es el que el chiste de siempre implica?
+
+Y lo que quiero hacer en cuenta es que las integraciones también pueden ser secuenciales o en paralelo.
+
+Y a donde yo voy a referir a esto en mi plan, porque entonces en mi plan te voy a decir etapa de inicio, comienza, termina, ¿cuánta hora?
+
+Etapa de análisis, comienza, termina, ¿cuánta hora?
+
+Etapa diseño global, comienza y termina en cuantas horas y entonces me voy a poner implementación.
+
+¿Qué voy a poner? Interación 1, iteración 2, iteración 3.
+
+Cuando comience y termina cada una, probablemente que como no hay circunstancia, haya, de repente comienza a rastrear al mismo tiempo y termina al mismo tiempo, esta comienza y termina en el medio derecha, eso es lo que te voy a pedir.
+
+También lo primero que vamos a utilizar esto y luego lo que hago es superar, ¿ok?
+
+O sea, lo normal sería inicio, análisis, diseño y luego podría ser...
+
+Sí, normalmente en lo iterativo uno siempre lo hace en la típica.
+
+Ok, y podría variar como mencionábamos anteriormente, porque podría ser variada, superar.
+
+Yo puedo tener también en el diseño global, dos iteraciones.
+
+Ahora, ¿qué es lo que va a sacar en cada iteración?
+
+¿Qué significa la iteración, señores?
+
+Tienes que tener un comienzo, un fin, un objetivo y un producto.
+
+¿Ok?
+
+Lo que yo no puedo decir es que tengo un desarrollo iterativo porque tengo análisis en un global.
+
+Entonces, con un paso de fin, terminé una iteración y estoy definiendo otra iteración.
+
+¿Me explico?
+
+¿Y eso de dónde viene?
+
+De esta visión.
+
+¿Por qué quiere el modelo de enfriamiento?
+
+El modelo de inspiración es un ciclo, el ciclo cuando termina, cuando yo logro alcanzar el objetivo, que era igual que la cascada, el modelo es infinito, de vuelta a toda la habilidad, iterando, obviamente esto no queda en la aplicación práctica, Pero nosotros sabemos este modelo, dado que el proceso es básicamente lineal, porque el espiral es para el control de los tiempos, señores.
+
+Y por eso es que cada tiempos que yo identifico debería tener una solución.
+
+Y cuando ya yo tengo todo lo que hemos construido, que debería poder comenzar mi proceso de desarrollo de software.
+
+¿Cuánto va a ser que ustedes todos aplicamos el modelo de seguridad sin más?
+
+Todos aplicamos el modelo de seguridad, lo que ya hemos hecho, cualquier proyecto de desarrollo de software, aplicamos el modelo de seguridad de software.
+
+La que acaba de conseguir uno todo por respecto a dónde aplicamos el modelo de inspiración obligatorio todos si estamos haciendo realmente el proceso de desarrollo sólido.
+
+¿De las revisiones?
+
+¿Ah?
+
+De las revisiones.
+
+No de las revisiones.
+
+¿Qué actividad de los que nosotros hemos tratado me garantizan que yo empiece a lo que les acabo de decir?
+
+¿Qué es el análisis creativo para controlar los tiempos?
+
+Nosotros controlamos los riesgos en algún momento, ¿no?
+
+Y entonces, ¿cómo van a tener un proyecto?
+
+Si no, no, no, no.
+
+¿Qué es lo que hacen ustedes?
+
+Controlar los riesgos, ¿eh?
+
+Controlar el riesgo, ¿verdad?
+
+No, controlamos los riesgos.
+
+Desarrollamos a los riesgos, es verdad.
+
+O sea, digamos que, que no, no, tal, naturalmente.
+
+Nosotros vamos a desarrollar software sin control de riesgo.
+
+¿A dónde está el control de riesgo, señores?
+
+¿Cuáles son las actividades de la etapa de inicio? Cuéntenme.
+
+¿Cuáles son las actividades de la etapa de inicio?
+
+Eso es una de las actividades de la etapa de inicio.
+
+¿Adivinen qué es la ayuda de tu actividad?
+
+La ayuda de tu actividad.
+
+Entonces, ya venimos a aplicar el modelo de actividad.
+
+¿Qué se hace en la actividad?
+
+Chicos, ¿qué es analizar lo operacional, lo tecnológico en los tiempos?
+
+¿Y qué es lo que hacemos en ese análisis?
+
+Así que tenemos que, o poco, lo vamos a solventar.
+
+¿Y si no podemos solventar lo que vamos a acudir, no vamos a pasar?
+
+No. Entonces, en todo lo que se desarrolla la sombra, se aplica en la derecha, ¿ok?
+
+Esta idea de la iteración escaló al recorrido interno también, porque esto se ve como ciclo, porque cada riesgo yo lo tengo que analizar en una iteración, ¿me explico?
+
+Porque cada riesgo tiene que tener una solución particular.
+
+Y por eso te lo voy a explicar absolutamente en orden.
+
+Cuando te lo ven que va creciendo, ¿qué significa ese creciendo?
+
+Que a medida que vamos resolviendo lo que estamos más cerca de qué?
+
+De comenzar con el desarrollo de sonidos.
+
+Pero tú vos pido que es la cultura verdad, vale, intuitivamente.
+
+¿Qué es lo que nos tenemos que hacer?
+
+Desarrollar sin controlar los niños.
+
+¿Ok?
+
+Nosotros estamos viendo, señores, modelos clásicos fundamentos.
+
+Pero si no se explica en el proceso, no va a llegar a ningún lado.
+
+¿Ok?
+
+¿Un modelo evolutivo puede no ser implementado?
+
+No, yo un modelo evolutivo sin plano. Acuérdate que evolutivo lo que significa es que tú trabajas en interacción.
+
+Cuando tú trabajas en interacción en criterio de estudios, yo tengo que definir objetivos, ver las actividades que voy a llevar a cabo para poder resolver o alcanzar el objetivo.
+
+y la iteración va a terminar cuando yo genere este producto para el producto.
+
+Esta pared, si yo la aplica en el sol, son puras iteraciones.
+
+Ya me explico, solo que la primera, tú la voy a llevar a cabo para hacer cualquier cosa que no tiene nada que dar guantes.
+
+Por eso esto solito no tiene el sentido de decir que uno no usa por esto, o sea, uno usa esto porque está haciendo necesidad de desarrollo de software.
+
+¿Me explico? Lo que uno toma, lo que ha tomado la metodología es de esencia para plantear maneras que uno pinta dentro de la esencia. ¿Me explico?
+
+Entonces, cuando usted está hablando de la metodología, ¿no es decir, utilizamos un modelo cascate, un modelo lineal?
+
+No tiene que resignar de eso, sino que la única que tiene que resignar es si tú vas a utilizar alguna metodología formal por algún motivo, es referenciar el modelo.
+
+El modelo metodólogo no tiene que diferenciar ninguno porque ya tienen una cascada obligada que tienen que seguir y no tienen que inventar la cuerda, cual es la cascada que ustedes tienen que seguir.
+
+Inicio, análisis, diseño global y tienen implementación. Ahora en la etapa de implementación ustedes sí pueden justificar si van a tener interacción.
+
+Si cuando la instalación tiene que poner la cantidad de una base, ok, tiene que poner la cantidad.
+
+Y si lo voy a pintar el modelito, voy a pintar.
+
+Y implementación, lo voy a pintar con la camita, no se confunde con entregas por etapas, porque son modelos metodológicos, a donde cada etapa es igual a una versión.
+
+No lo explico. Cuando yo utilizo el modelo en la otra etapa es porque ya yo tenía algo como esto en mente.
+
+Yo no explico, entonces simplemente lo pinto en mi cascada, pero yo le estoy diciendo que eso va a implicar cuatro versiones, dos versiones, tres versiones.
+
+¿Ok? Y ustedes van a ver que dentro de la página del modelo de todos, la parte de la pincena de esta etapa, Está como el diseño detallado, la implementación, no explico, porque es como que yo sé que vuelven dos versiones ya obligadas de la implementación de las nuevas.
+
+¿Ok? Y está ella ya planificando el proceso.
+
+Tiene un modelo que es el mismo modelo que debería tomar en cuenta, que es del entero evolutivo.
+
+La entrega evolutiva es la cascada con la implementación 100% iterativa, ¿ok?
+
+Ahora ese 100% iterativo depende en el caso de Aries, son dos iteraciones.
+
+En el caso de Aries más O, cuatro iteraciones, me explico.
+
+Pero la entrega evolutiva ya contempla que la implementación es una etapa iterativa.
+
+Y la otra es horrible.
+
+¿Por qué? Porque cuando tú llegas a la implementación, pero si tú tienes bien definido tu mantenimiento, usted se puede ir tranquilo en su etapa de implementación, cada quien está con sus recursos, ¿verdad?
+
+Porque están seguros de que el mantenimiento no está todo bien.
+
+La metodología cambia, señores, toda, cualquiera que tenga un lugar hasta el principio de desarrollo agil, apoya exclusivamente a la etapa de implementación.
+
+Y en lo que se centra, en que como está todo bien genitalizado, ¿Qué es lo que vamos a tratar de hacer?
+
+Generar lo más rápido posible esos elementos de valor.
+
+¿Para qué?
+
+Para que los usuarios potenciales nos puedan probar lo más rápido posible.
+
+Nosotros podemos lanzar versiones a corto plazo.
+
+Pero la corto plazo no es una semana, señor.
+
+La versión a corto plazo es seis meses, cuatro meses.
+
+Ahora me explico una cosa que puede ser muy grande, si nosotros trabajamos con nuestro que hable en implementación, vamos a tener todos los pedacitos bien armados y vamos a tener a nuestros usuarios potenciales probando para que no haya una continuidad sin que todo esté igual. Y ahí viene lo de la filosofía que dice que el cliente es parte del equipo, Entonces uno dice que el cliente es parte del equipo, ahí lo tengo con mucho cariño, ni siquiera sé quién es el cliente alguna vez, pero no hay problema, yo tengo la cronofía, ¿qué significa que el cliente es parte del equipo?
+
+es una empresa desde el salón al software. ¿Por qué? Porque aquí tenemos la materia prima y la otra media es la materia prima del cliente. Adivinense, el cliente es parte o no es parte del equipo, porque si yo me identifique la oportunidad aquí, no voy a poder... se están dando vueltas, que lo que estamos es como dando vueltas sobre lo que los detienen que estén bien. ¿Y qué significa más allá que yo tenga ese cliente como parte
+
+del equipo? Señora, ¿qué hay? Un momento. Diseño global. ¿Qué se hace? La interfase o la famosa experiencia visual. ¿Quién tiene que estar conmigo para yo sustentar mi diseño interfaz, mi usuario y mi usuario potencial.
+
+¿Y quién tiene que estar conmigo en la implementación?
+
+El usuario potencial o el programar. ¿Para qué tiene que estar conmigo?
+
+Cuando yo tenga tres, cuatro funcionalidades implementadas, donde viene la prueba.
+
+Y entonces mi naturalmente la implementación va a quedar con tres.
+
+Aprobación técnica y aprobación funcional.
+
+Pero la función siempre tiene que ser para los usuarios potenciales, porque si no lo hace el usuario potencial, falta lo que también está verdad.
+
+Probamos nosotros por los usuarios, no tenemos ni idea de los beneficios de los usuarios, lo que hacemos es un recorrido que no sabemos si tenemos valor o no, pero todos tienen una tremenda experiencia de usuario.
+
+Como un perdido en un teléfono móvil, 99% de los perdidos y barro y de interés, ¿qué uno hace? ¿Lo hace como? ¿Es un computador?
+
+No, ¿verdad? Entonces, ¿quién diseña las aplicaciones de perdido? Lo hace pensando en que tú tienes una pantalla, ¿ya?
+
+Y entonces sube, va, se te montan los botones de teléfono, tienes que ir para atrás, perdiste, perdido, ¿qué pasó?
+
+tremendo, tremendo, pero los mismos desarrolladores que también son usuarios y tienen que insultar y contar con mucho cariño los otros que se dan esta explicación cuando no están entiendo y dicen no, eso es lo que significa tener el cliente como parte del equipo y no es ser que se enfoca en "naturalmente" el proceso de saludo de soja.
+
+Creo que es lo que ha ido pasando en el área de los organismos.
+
+Que como los clientes ven, lo van poniendo en el nombre propio, a ver si creando las bodas, lo que acabaría de ser "natural", se convierte realmente en lo que dice.
+
+Y como eso está enfocado a la implementación, y está enfocado a resultados de valor, También está en el equipo de desarrollo, señores, y cuando yo utilizo un enfoque hábito, no hay jefe porque trabajamos con el equipo.
+
+Tiene que ser pequeñito porque ya vimos dos personas y no necesariamente se llevan bien, ¿verdad?
+
+Imagínense tres, cuatro, cinco, seis, diez, veinte, ¿verdad?
+
+Un nuevo equipo tiene que ser pequeñito, que no pasa mucho más tiempo peleando que trabajando, ¿sí?
+
+Y tiene que ser autónomo, cuando alguien autónomo, señores, cuando no tiene experiencia no puede ser autónomo.
+
+Cuando no sabe hacer tu trabajo no puede ser autónomo.
+
+Entonces un nuevo equipo de desarrollo ágil no puede ser con una persona así en peligro.
+
+Pero entonces un equipo autónomo no puede venir, porque si hay un jefe, no hay otro conmigo de su dejado.
+
+¿Entienden chicos?
+
+Entonces, ¿significa realmente decir que tenemos en torre de desarrollo ágil?
+
+Buenísimo es la implementación.
+
+Eso solo es posible si tenemos, señores, dos.
+
+¿Cuáles vamos a priorizar?
+
+Los técnicos, no, los técnicos no se priorizan, los técnicos se tienen que cumplir todos.
+
+Porque si no se cumplen los técnicos, no hay solución técnica.
+
+¿Cuáles son los que se priorizan?
+
+los funcionales en función de que? De lo que tenga más valor para el cliente.
+
+Entonces, si lo de mayor valor para el cliente es el control alquimicativo, vamos a poner un ejemplo, yo lo voy a comenzar por la métrica de desempeño.
+
+Y eso es lo que significa la priorización de los ejemplos.
+
+Normalmente al priorizar Uno está priorizando aquí Lo mismo que está ya como Decidiendo interacciones Y así pueden jugar con el siguiente
+
+Primera interacción La que voy a implementar con el 3 metros De 9 metros para 2 Segunda interacción Tercerya interacción
+
+De esa manera nosotros Podemos finalizar a corto plazo Se puede mantener a algún producto de valor y tenemos la continuidad del proyecto para que se ha hecho.
+
+¿Pero no se habla de la información de la ciudad de Zajardo? ¿Esta fase de producción?
+
+No, esto no hay ninguna fase. Esto cuando terminó está en producción.
+
+La flechita le dijo, yo como empresa, yo como equipo, en mi visión, ya yo pensé que este producto va a tener al menos 2 veces.
+
+¿Ok?
+
+¿Y por qué lo pensé?
+
+Porque eso te dio como los escritores, como el tono y el concho o la otra cosa, así, o como la de todo, etcétera.
+
+¿No?
+
+Es que todo la tiene que tener en mente, toda la versión, y al tener en mente la versión después ya de la primera, voy a tener en mantenimiento, la segunda complemento con esta parte, la tercera complemento con esta parte, ¿me explico?
+
+Sí, lo de la principal es simplemente decir, que lo dejen con esto, lo dejen con esto, lo dejen con esto, ya no es.
+
+Entonces ya entendemos aquí, chicos, las interacciones, lo grande, o puede ser así, básicamente lo grande es una sola cascada, pero luego la tengo.
+
+Una sola versión.
+
+Ya con eso entiendo que por lo menos si no hay uno de los cibles, o sea, si tú vas a implementar primero, inicial, y luego te va a hacer el ámbito intercortivo.
+
+Y además que no tiene mucho sentido.
+
+Me explico, tú puedes meter en más interacciones, por ejemplo, puedes meter interacciones aquí en análisis, pero no significa que tú metes interacciones en análisis, ¿cuál es el entregado de la danza?
+
+Puedes interpretar que era un documento, ¿verdad?
+
+Si tú defines dos iteraciones en qué estás pensando, Diego, es que este documento con una versión y la siguiente iteración, el documento viene con algo.
+
+O sea, se puede interpretar en el hipólica, ¿verdad?
+
+¿Verdad? ¿Verdad? ¿Ustedes tienen un documento de versión o versión?
+
+Es lo mismo que tengo hablando de esos ojos, pero probablemente esos son de cháfana donde ingresa, chávez, de nación, tiene que ver con un documento.
+
+Hay como un documento que yo tengo como para validar alguna cosa del documento.
+
+Ahí podría tener sentido.
+
+Pongan ese documento en el pecho.
+
+Supónganse que hay que entrar en el documento en el pecho aquí.
+
+El documento de visión versión 1, la segunda, el documento de visión versión 2.
+
+Bien, y en el caso de salud de la vida también, pero parece que eso no es tan común, porque si nosotras hacemos algo bien y colocamos a un lado, la, en lo que nosotros decíamos que nosotros tenemos, que ya está validado con nuestra identidad de posibilidades, Oye, no sé qué voy a hacer, ¿vale?
+
+Esto es lo que tenemos que cumplir, señor.
+
+¿Qué te voy a decir?
+
+De esta noche te pones iteraciones en un P.
+
+A ver, si nos habla justo ahora que va a ser como el mes que tiene, ¿me explico?
+
+Y comenzamos a tener un P.
+
+O sea, tengo un P, diez iteraciones que tiene.
+
+Cada día, cada cuatro horas, tiene un resultado en el sentido, señor.
+
+No, vamos a ir pensando aquí porque no se me escriba.
+
+¿Pregunta a todos?
+
+Yo creo que en algún momento, en algún momento, se me trae bien a la gente que está haciendo más.
+
+Hola, bueno, me involucrando, a ver que no vamos a hacer todos los trabajos de grado, Metodologías con...
+
+...todos naturales, hay una cantidad de una vez con la implementación sin saber lo que van a hacer.
+
+Y ya te ponen 20, 20, 20, 20.
+
+¿Qué es un print? ¿Qué es un print?
+
+¿Qué es un print?
+
+¿Por qué? Porque tenemos tres meses, no sé, tal vez decidieron que los tres meses se entregaban, la roba, la teníamos cada semana.
+
+¿Y qué es lo que está aquí? Si te acuerdas el día de hoy, te vas a dar cuenta que no puedes tener en la primera semana los requerimientos.
+
+La primera semana fecha es también lo que van a hacer en el frío.
+
+¿Ustedes están diciendo eso? Que ya hay una planificación que no es real.
+
+Yo no tengo que tener 20 iteraciones, yo tengo que tener 4 iteraciones.
+
+Y después de la primera iteración, un mismo.
+
+Y así yo comenzar a planificar para ya no estar atrasado antes de empezar con el trigo.
+
+Eso no es lo que es.
+
+Claro, que eso no tiene por qué durar lo mismo, porque depende del objetivo que tú quieras controlar.
+
+Entonces, tú puedes decir, yo utilizo un modelo ágil por parte de toda mi planificación, pero en mi cabeza yo tengo que saber que la definición de requerimiento, yo no la puedo hacer en dos días porque la gente tiene un conocimiento de los otros, etc.
+
+Entonces, yo mismo digo, en la primera semana tengo todo listo, en la segunda, instalo la otra cosa en el tercer formado y terminar de 20 convirtiéndose en 80 o 20.
+
+De los tres meses, a copiar y lo práctico, ¿lo puedo durar en el tabú de riesgo o mal?
+
+Me termino el grado.
+
+Esto no es el modelo gráfico.
+
+Es que el modelo, si uno lo entiende, ayuda a cómo dividir tu tiempo en función de la regla que yo también le comentaría a su tiempo, ¿no?
+
+no? Horizonte completo: 80/20. 80% de tiempo invertido en qué? La definición del requerimiento, señor. Entonces yo digo, ah mira, negocio, ya que puedo tener 2, 3 versiones, etc. Pero yo estoy segura que mi punto de control final es la primera versión, aunque no sea completa, y en el caso voy a tener entonces clave el trato
+
+a continuar y obviamente las veces no tienen que guardar aquí para atrás o hacerle caso a la gente que tiene experiencia de su suicidio o de este maduro
+
+ok voy a usar los nombres que ustedes quieran en cerca pero de este caso yo lo voy a llamar
+
+porque me gusta, porque mola, porque no sé qué, pero al final yo digo, no te voy a inventar lo mismo.
+
+Damos aquí, iteración.
+
+Y el resultado de la iteración, como les digo, da fuente de tranquilamente dos componentes.
+
+Y pueden pensarlo en dos iteraciones, y me explico, el resultado de la iteración no es el componente tal, el resultado de la iteración no es el componente tal.
+
+Yo de aquí entonces lo dividí, también es interesante, es decir, tener las interacciones, si tengo equipo de trabajo, es que tengo uno recurso para esta interacción trabajando aquí, otro recurso para esta interacción matriculada.
+
+¿Qué pasa?
+
+Si hay una sola iteración, no hay iteración.
+
+Entre la etapa ni la implementación, ¿no explico?
+
+En tus actividades, en algún momento, podrá que la persona...
+
+O sea, si solo hay esta iteración, no hay iteración, es la misma etapa.
+
+¿Sí?
+
+¿Y si en esa etapa oculta un riesgo que no se contempla los riesgos?
+
+¿Se soluciona en esa misma iteración o se va a corresponder?
+
+No, no se vale el significado de iteración.
+
+va a tener que ver en los dos meses que te quedan como tu logra.
+
+Eso, lo explico, por eso es que es importante que los directos de 3 milímetros de tu país.
+
+Escuchen, señores, porque la pregunta que me ha hecho no es nada, aparte de la impresa y que no se ha citado nada, yo le doy a alguno, yo quiero que tengan mucho éxito, pues.
+
+Un poco probable si yo no valía, sino que ahora solo le queda una última oportunidad de lo que no han pedido, ¿no?
+
+Pero si no te dan preguntas, no te manda que puedan prender.
+
+o sea, porque va a tener dos versiones, el documento de edición, la versión 1, el documento de edición, la versión 2.
+
+Y en este caso, a la hora de ello, el regate al profesor, para que el producto de café, si le requiere, no va a ser hecho por algún interés.
+
+No, porque tú no vas a trabajar con un cliente que cada día te va a definir un requisito diferente a nuestro equipo.
+
+eso es viable, por eso es que uno tiene que acordar las cosas, entonces es por eso que yo voy a poner los requerimientos, si después yo estuviera con una empresa formal, me cambia los requerimientos, es un proyecto nuevo, y tenemos que comenzar a acabar, en fin, por eso es que uno tiene que se formar, pero parece que la mayoría de los casos no tienen un cliente, el cliente tú lo identificaste como oportunidad para ti como empresa
+
+lograr el producto en el tiempo con la condición de que todavía le voy a dar, ¿me explico?
+
+Pero si tú te vas a dar una empresa formal tiene que ser más formal porque si no, hoy mira, me lo mandé con tu humor no, mira, yo pensé que esto me era tan importante vos me vas a comenzar a decir
+
+maravilloso, pues yo soy un nuevo proyecto usted me va a pagar por todos los cambios, ¿me explico?
+
+lo anterior, no hay ningún problema, ¿entiendes?, esto no puede ser así a gusto o a consumir.

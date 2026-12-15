@@ -1,0 +1,109 @@
+[Repaso e Introducción a los Ejemplos de Requerimientos No Funcionales bajo ISO 9126 / ISO 25010]
+
+Habíamos quedado pendientes con la clasificación en la matriz PIECES y la norma ISO/IEC 9126 (e ISO 25010) para que ustedes revisaran los niveles generales y subatributos técnicos. A continuación, les presentaré un ejemplo representativo de cada categoría de requerimiento no funcional para sumar a su compilado de estudio.
+
+Como primera categoría, un ejemplo de requerimiento de Funcionalidad: "El formato de almacenamiento y distribución de todos los reportes generados por el sistema debe ser en formato PDF".
+
+Para la categoría de Confiabilidad: "Garantizar la recuperación automática del sistema después de la ocurrencia de una falla en un tiempo inferior a 30 segundos".
+
+En cuanto a la Facilidad de Uso (Usabilidad): "Utilizar el estándar WCAG (Web Content Accessibility Guidelines) en todas las interfaces de usuario del sistema". El estándar WCAG representa la norma internacional en desarrollo web moderno para garantizar la accesibilidad de personas con discapacidades visuales, auditivas o motoras que utilicen el sistema.
+
+Dentro de la Facilidad de Uso también se agrupa todo lo referente al diseño de interfaces, estándares de usabilidad, guías de estilo visual e implementación de tutoriales interactivos. Por ejemplo, "Implementar un tutorial interactivo de inducción para nuevos usuarios" constituye un requerimiento técnico no funcional de facilidad de uso.
+
+Es necesario aclarar que la elaboración de un manual de usuario no se clasifica como requerimiento técnico, sino como documentación del sistema. Sin embargo, la implementación de un mecanismo digital de soporte —como una wiki estructurada o un chatbot de preguntas frecuentes— sí constituye un requerimiento funcional o técnico de facilidad de uso. Todo equipo debe generar la documentación necesaria para el mantenimiento técnico de la solución y para la operación del usuario.
+
+[Requerimientos No Funcionales de Eficiencia, Mantenibilidad y Portabilidad]
+
+Para la categoría de Eficiencia de Desempeño: "Garantizar que el tiempo máximo de respuesta para las consultas a la tabla de ingresos no supere los 500 milisegundos para una carga de 100 usuarios concurrentes".
+
+En la categoría de Facilidad de Mantenimiento: "El código fuente desarrollado debe mantener una cobertura mínima del 90% en pruebas unitarias automáticas". Cabe destacar que los estándares internacionales de certificación de calidad suelen exigir una cobertura superior al 95% para auditorías de software.
+
+Esta exigencia de mantenibilidad aplica estrictamente cuando el equipo programa código fuente desde cero. Cuando se evalúa e integra una aplicación comercial existente (COTS), los requerimientos de mantenibilidad interna no aplican al evaluador, pues la mantención del código recae sobre el proveedor comercial. En ese contexto, la evaluación se orienta hacia la portabilidad y la permanencia operativa de la plataforma.
+
+Para la categoría de Portabilidad: "Desplegar la solución en entornos Linux mediante contenedores Docker sin requerir modificaciones en el código fuente". La tecnología de contenedores Docker representa el estándar moderno de empaquetado y distribución modular de software.
+
+[Asignación de Pesos y Ponderación de Requisitos en la Evaluación COTS]
+
+En la evaluación de software comercial (COTS), la asignación de pesos entre requerimientos no debe realizarse de forma equitativa. Se debe otorgar una ponderación mayor a los Requerimientos Funcionales frente a los Requerimientos No Funcionales (por ejemplo, una relación de 60/40 o 65/35), puesto que la satisfacción funcional determina la automatización efectiva de los procesos del cliente.
+
+Si un requerimiento funcional es declarado en el SRS, se asume que es 100% automatizable dentro de la arquitectura elegida. Dentro de los Requerimientos Funcionales, se debe asignar un mayor peso a aquellos vinculados a las actividades primarias del negocio frente a las actividades de apoyo secundarias. Asimismo, se debe priorizar aquellos requerimientos que aporten el mayor beneficio tangible y ahorro de tiempo en las tareas más repetitivas del usuario.
+
+Respecto a la jerarquía de importancia en los seis niveles de la norma ISO 9126 / ISO 25010, la Funcionalidad y la Facilidad de Uso (experiencia del usuario) ocupan el primer nivel de prioridad técnica. En segundo nivel se sitúan la Confiabilidad y la Eficiencia (disponibilidad continuada y gestión racional de memoria y procesador). Finalmente, la Mantenibilidad y la Portabilidad complementan la arquitectura del producto.
+
+[El Impacto de la Inteligencia Artificial en el Desarrollo de Software]
+
+En la industria actual del desarrollo de software, la incorporación de motores y modelos de Inteligencia Artificial especializada permite automatizar tareas complejas de codificación, pruebas y configuración de entornos.
+
+Sin embargo, la presencia de la IA no sustituye al ingeniero de software. La responsabilidad profesional exige que las personas permanezcan cerca de los usuarios finales para comprender las necesidades reales de la organización, definir la especificación formal de requisitos y auditar la exactitud del código generado automáticamente.
+
+[Técnica de Documentación: Jerarquía Funcional]
+
+Entre las técnicas de especificación de requisitos se encuentra la Jerarquía Funcional, la cual representa la descomposición en árbol o estructura de organigrama de un proceso de negocio.
+
+La Jerarquía Funcional es útil cuando la solución informática apoya un proceso organizacional complejo de alto nivel. Si el alcance se limita a actividades discretas o a la integración de software COTS preexistente, su elaboración resulta innecesaria y no añade valor documental significativo.
+
+Como ejemplo de aplicación de esta técnica, el Proceso de Procura (Compras) de una organización se descompone jerárquicamente en tres grandes actividades de alto nivel:
+
+1. Registro y Homologación de Proveedores: Gestión formal de relaciones contractuales a largo plazo con proveedores calificados que garantizan el suministro de insumos clave.
+2. Gestión Transaccional de Compras: Emisión de órdenes, control de facturación y recepción física de mercancías.
+3. Evaluación Continua de Desempeño: Auditoría periódica del nivel de servicio y cumplimiento de los proveedores para determinar su continuidad contractual.
+
+Esta descomposición muestra la estructura de complejidad del negocio, aunque no refleja la secuencia temporal de ejecución de las tareas.
+
+En la representación gráfica de la Jerarquía Funcional, una actividad o subproceso identificado (por ejemplo, la actividad A1 dentro del proceso A) puede aparecer vinculado visualmente a más de una rama. Esta notación no significa que la actividad A1 se vaya a desarrollar o programar por duplicado, sino que su funcionalidad o módulo automatizado deberá ser invocado y reutilizado desde múltiples puntos o secciones de la aplicación informática.
+
+Desde la perspectiva de la implementación y el diseño de software, la Jerarquía Funcional aporta la estructura base para la navegación general y la distribución modular del sistema. Cada nivel del árbol jerárquico (Nivel 1, Nivel 2) se traduce directamente en los módulos principales, pestañas de navegación o secciones de la interfaz de usuario. Asimismo, la jerarquía visualiza qué unidades funcionales serán requeridas de manera recurrente por distintas áreas del proceso.
+
+Sin embargo, si el proyecto se enfoca en la integración de aplicaciones comerciales preexistentes (COTS) o no abarca un proceso organizacional de alto nivel con desarrollo nativo, la elaboración de una Jerarquía Funcional no añade valor sustancial, ya que la arquitectura modular ya viene predefinida en las herramientas comerciales seleccionadas.
+
+[Técnica de Casos de Uso y Plantillas de Pseudocódigo]
+
+Respecto a la técnica de Casos de Uso, esta se compone de dos elementos diferenciados: el Diagrama de Casos de Uso (representación gráfica de actores e interacciones) y la Plantilla de Especificación Detallada.
+
+La plantilla de especificación de casos de uso constituye una herramienta de pseudocódigo orientada a detallar la interacción lógica paso a paso entre el usuario y el programa de la unidad funcional. Es en el cuerpo de esta plantilla detallada donde resulta metodológicamente correcto utilizar la sintaxis "El usuario solicita..." y "El sistema responde...", ya que no se refiere al sistema en un sentido abstracto, sino a la secuencia lógica de ejecución del programa informático.
+
+Si un mismo caso de uso interactúa con múltiples actores primarios, se debe documentar una plantilla de especificación independiente para cada actor, debido a que el flujo de eventos, permisos y respuestas del programa varía según el rol que ejecuta la acción.
+
+Completar una plantilla de caso de uso con descripciones genéricas como "el usuario entra al sistema" y "el sistema muestra la pantalla" no aporta valor técnico. La especificación detallada de casos de uso solo justifica su uso cuando se desglosa el pseudocódigo algorítmico estructurado (línea a línea) que servirá de base directa para la codificación. Si un proyecto especifica 50 casos de uso a nivel algorítmico, dispondrá de 50 unidades de programa delimitadas para su distribución en el equipo de desarrollo.
+
+Esta técnica de especificación detallada mediante plantillas algorítmicas pertenece a la Etapa de Diseño Global e Implementación. En la Etapa de Análisis de Requisitos no debe incluirse especificación detallada de pseudocódigo en plantillas, pues en esta fase la prioridad es delimitar el qué y no el cómo algorítmico.
+
+[Identificación de Actores Primarios y Secundarios en Casos de Uso]
+
+En la Etapa de Análisis, el elemento imprescindible que se extrae de la técnica de Casos de Uso es la definición formal de los Actores. Bajo los estándares de ingeniería de requisitos, en la fase de análisis únicamente se documentan y especifican los Actores Primarios.
+
+Un Actor Secundario se define como un rol o subsistema técnico de soporte que no utiliza la funcionalidad para el cumplimiento de sus tareas operativas directas, sino que interviene exclusivamente para brindar mantenimiento, respaldo o soporte administrativo al sistema. Por ende, los actores secundarios representan roles de infraestructura o mantenimiento y no usuarios del negocio.
+
+Los casos de uso están orientados a documentar la interacción de las personas reales que operan el software. Por ello, a los usuarios operativos se les denomina formalmente actores primarios. Aunque en los diagramas de casos de uso puedan representarse sistemas externos automatizados como actores, en la Etapa de Análisis el foco exclusivo de los actores primarios recae sobre los roles humanos de la organización.
+
+Al analizar un proceso de negocio, la persona o rol principal que ejecuta las tareas automatizadas constituye el primer actor primario. No obstante, se deben identificar y documentar los demás roles humanos que interactúan con el flujo (como supervisores, aprobadores o clientes), ya que la arquitectura de software y las interfaces deben contemplar las atribuciones de cada uno.
+
+Es un error conceptual frecuente en la documentación citar a una entidad u organización completa como actor (por ejemplo, definir a una universidad o a una empresa proveedora como actor). Una organización contiene múltiples cargos y personas con responsabilidades diversas. Los actores primarios deben ser siempre los roles específicos desempeñados por las personas dentro de dicha organización.
+
+Por ejemplo, en un proceso de compra o procura, la empresa proveedora constituye una organización externa. Al definir la solución informática, no debe declararse "Actor Proveedor", sino precisar los roles humanos concretos con los que interactúa el sistema, tales como "Contacto Administrativo del Proveedor", "Gerente de Cuenta" o "Encargado de Cobranzas".
+
+Si se construyeron adecuadamente los Diagramas de Actividades de la organización, los roles asignados a los carriles o calles (*swimlanes*) del diagrama determinan de forma directa la lista de actores primarios del software.
+
+[Técnica de Historias de Usuario y Criterios de Aplicación]
+
+La técnica de Historias de Usuario representa una alternativa para la especificación y priorización de requisitos, enfocada principalmente en la organización de entregables por iteraciones.
+
+Al estructurar el documento de requisitos (SRS), una práctica recomendada consiste en vincular directamente cada actor primario con los módulos, formularios y reportes específicos a los que tendrá acceso. Esta correspondencia facilita la configuración posterior de los esquemas de seguridad, los permisos de rol y las matrices de control de acceso (ACL) en las herramientas comerciales o desarrollos nativos.
+
+Existen distintas modalidades de redacción de Historias de Usuario. La estructura básica o corta se redacta desde la perspectiva del usuario mediante la sintaxis: "Como [Rol], quiero [Funcionalidad], para [Beneficio]".
+
+Desde el punto de vista del diseño e implementación de software, la Historia de Usuario corta puede resultar insuficiente si la descripción es demasiado abstracta o deja implícitos requerimientos técnicos no declarados. Si bien permite agrupar tareas por rol para asignarlas a un desarrollador, acarrea riesgos de planificación si las funcionalidades de dicho rol dependen de datos o procesos ejecutados por otros actores.
+
+[Priorización por Iteraciones y Nivel de Redacción de Objetivos vs. Requerimientos]
+
+En metodologías iterativas e incrementales, la priorización de las Historias de Usuario o Requerimientos Funcionales no debe realizarse mediante un orden numérico correlativo (1, 2, 3...), sino mediante su asignación explícita a la iteración del ciclo de vida en la que serán construidos y entregados.
+
+En la Iteración 1 se deben incorporar y construir los requerimientos primarios que permitan obtener una primera versión o prototipo funcional utilizable que entregue valor directo al usuario o cliente. En las iteraciones posteriores (Iteración 2, Iteración 3) se integran los requerimientos secundarios y de apoyo. Esta clasificación por iteraciones simplifica la planificación de tareas y la asignación de responsabilidades dentro del equipo de proyecto.
+
+Existe una distinción jerárquica fundamental entre un Objetivo del Proyecto y un Requerimiento de Software:
+
+Un Objetivo del Proyecto representa una meta de alto nivel cuya consecución exige la ejecución de múltiples actividades y la consolidación de un conjunto de entregables complejos. 
+
+Un Requerimiento de Software representa la especificación atómica de una acción, producto o característica técnica concreta y acotada. Un requerimiento individual no posee la categoría de producto final independiente, sino que constituye una unidad funcional que, al integrarse con el resto del catálogo de requisitos, conforma la solución informática global.
+
+Respetar el nivel adecuado de granularidad al redactar objetivos y requerimientos, así como seleccionar únicamente las técnicas de documentación que aporten valor real al proyecto, evita la duplicación de información y optimiza la eficiencia técnica del equipo de ingeniería de requisitos.

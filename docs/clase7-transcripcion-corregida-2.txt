@@ -1,0 +1,171 @@
+[Entrada a la Etapa de Análisis y Oportunidades de Negocio]
+
+Vamos a hablar formalmente de la Etapa de Análisis del Proceso de Desarrollo de Software (PDS): cuáles son sus insumos de entrada, cómo la vamos a llevar a cabo, sus actividades, entregables, técnicas y cuáles son los objetivos que nos guían. Acuérdense siempre de que la Etapa de Análisis es la primera etapa técnica del proceso de desarrollo dentro de la Fase 1 del Ciclo de Vida del Desarrollo de Software (CVDS). Si llegamos a Análisis es porque tenemos una oportunidad de negocio claramente identificada en la Etapa de Inicio, validada por una solución factible y con una planificación que se va a llevar a cabo.
+
+Por lo tanto, la entrada obligatoria a la Etapa de Análisis son las Oportunidades de Negocio identificadas previamente. Recuerden que la declaración de oportunidad no es una lista de deseos abstracta, sino el punto de partida que nos va a servir para evaluar nuestro trabajo. ¿Cuál es nuestro trabajo? Lograr implementar de forma efectiva un sistema informático.
+
+¿Cuáles son esas entradas concretas? Los procesos y actividades de negocio a apoyar. En la declaración de oportunidad debe estar declarado un proceso total o parcial, o dos actividades específicas, porque si no estuvieran declarados los procesos o actividades, no hubiese habido contenido alguno en la Etapa de Inicio. En el Documento de Visión se les pidió hacer una documentación de alto nivel de esas actividades o procesos utilizando la visión sistémica. Aunque vayamos a automatizar únicamente una actividad dentro de un gran proceso, tenemos que mantener la perspectiva completa del proceso para evaluar el impacto e identificar de dónde provienen las entradas que necesita el pedacito que vamos a automatizar.
+
+[Delimitación del Alcance de Automatización en los Procesos]
+
+En la Etapa de Inicio teníamos los procesos documentados con su delimitación general. Ahora en Análisis esa documentación la tenemos que transformar. Debemos resaltar y documentar explícitamente qué parte de cada proceso o actividad vamos a automatizar, porque esos son los requerimientos que tenemos que definir.
+
+Por ejemplo, si un proceso cuenta con cinco entradas y lo único que se puede automatizar es la captura de dos de esas entradas, eso es lo que se debe delimitar y resaltar en Análisis. En la declaración de oportunidad no se especifica en detalle el alcance de la automatización; si acaso se indica una automatización completa del proceso, se entiende que abarca captura, procesamiento, almacenamiento y distribución. Sin embargo, no se sabe aún exactamente cuántas entradas, cuántas salidas o cuál es el flujo detallado. En la mayoría de los casos reales no se automatiza el proceso al 100%, sino que se automatiza la captura y el procesamiento, el procesamiento y el almacenamiento, o el almacenamiento y la distribución de salidas. Y eso es lo que debemos documentar formalmente en Análisis.
+
+[Modelado de Procesos de Negocio en la Etapa de Análisis]
+
+El primer trabajo formal de la Etapa de Análisis es tomar el proceso de negocio y modelarlo. Si en la Etapa de Inicio no modelaron el proceso de negocio bajo la idea de la oportunidad, en Análisis es obligatorio hacerlo. En este punto, el modelo del proceso de negocio puede seguir siendo general en cuanto a notación, es decir, no se requiere seguir una notación rígida de ingeniería de software todavía; se pueden representar los roles con figuras, las salidas con iconos y el flujo con flechas simples, pero la representación debe ser sumamente clara.
+
+El modelo del proceso de negocio debe reflejar con precisión: cuáles son las entradas del proceso, cuál es el flujo secuencial de sus actividades, qué información parcial se genera entre una actividad y otra, y cuáles son las salidas esperadas por el negocio. 
+
+Al modelar el proceso de negocio no se meten herramientas tecnológicas, no se meten recursos informáticos, ni sistemas, ni rol sistema, ni software. El 'rol sistema' no existe en el modelado del proceso de negocio puro. Estamos modelando la realidad operativa del negocio antes de incorporar la solución informática.
+
+[Definición de Requerimientos Funcionales por el Ingeniero]
+
+A partir de la delimitación del proceso de negocio, se procede a definir los Requerimientos Funcionales. Cuando se comienza a identificar que se debe construir un reporte o una pantalla, se está identificando una tarea automatizada, y una tarea automatizada es un requerimiento.
+
+Los requerimientos los redacta el ingeniero de software, y cada requerimiento debe derivar de manera directa en una visión inmediata del producto informático concreto (un programa, un componente de software, una estructura de almacenamiento o un reporte). Los requerimientos no pueden ser una lista de deseos; deben ser acciones automatizadas verificables.
+
+Al definir los requerimientos, si se indica que se van a construir reportes, se está automatizando la distribución de salidas; si se especifica un repositorio para guardar la información, se está automatizando el almacenamiento persistente; y si se automatiza el flujo de tareas, se está realizando procesamiento y distribución. Siempre que se automatiza el procesamiento se automatiza también la distribución, porque la información procesada debe entregarse a las personas que la consumen.
+
+[El Enfoque de Sistemas y la Medición del Desempeño del Proyecto]
+
+El objetivo principal de la Etapa de Análisis es definir los requerimientos de software. Estos requerimientos representan el Paso 1 del enfoque de sistemas para el diseño informático: definir los objetivos. Los requerimientos son los objetivos contra los cuales se evaluará el desempeño de la empresa de desarrollo.
+
+El éxito del trabajo informático en una empresa de software se mide strictly por el cumplimiento de los requerimientos. Si al finalizar el horizonte de tiempo del proyecto se toma la lista de requerimientos y se verifica la construcción del primero, segundo, tercero, cuarto y quinto requerimiento, se tiene un proceso bajo control de ingeniería. 
+
+Los Requerimientos Funcionales son la respuesta técnica del ingeniero a los requisitos planteados por el cliente o mercado, garantizando que se cubre la necesidad del negocio. En una solución informática, el software debe responder operativamente a cada una de estas funcionalidades; de lo contrario, la aplicación no apoyará los procesos de la organización.
+
+[Diferenciación entre Requerimientos Funcionales y No Funcionales (Técnicos)]
+
+En una solución informática existen dos tipos de requerimientos: los Requerimientos Funcionales, que derivan directamente de las actividades del proceso de negocio, y los Requerimientos No Funcionales o Técnicos, que abarcan la infraestructura, la arquitectura de software, los niveles de comunicación, la escalabilidad, la confiabilidad, los tiempos de respuesta y los recursos técnicos necesarios.
+
+Los Requerimientos No Funcionales (Técnicos) no son los recursos físicos en sí mismos, sino las actividades técnicas que el ingeniero debe llevar a cabo para garantizar que los recursos operen de forma integrada (configuración de protocolos, esquemas de comunicación, integraciones de software y parámetros de seguridad).
+
+Redactar un requerimiento no funcional es más complejo que redactar un requerimiento funcional. Un Requerimiento Funcional describe la acción del negocio a automatizar. En cambio, un Requerimiento No Funcional debe incluir la actividad técnica, el objetivo de calidad a alcanzar, el diseño de la solución técnica y el diseño de las pruebas para verificar que el requerimiento se implementó correctamente.
+
+[Diseño de Pruebas y Pase a Producción de Requerimientos Técnicos]
+
+Un requerimiento técnico no funcional solo se considera listo para pasar a producción cuando el diseño de sus pruebas logra un ciclo de ejecución exitoso de manera sostenida. Un ciclo exitoso significa que la métrica esperada (como un tiempo de respuesta o una tasa de disponibilidad) se alcanzó de forma consistente y no por azar. Se debe someter el requerimiento técnico a un periodo de prueba continuo para garantizar que responderá de manera predecible bajo condiciones de carga real.
+
+La solución informática entra en producción de forma definitiva cuando todos los requerimientos no funcionales (técnicos) han sido probados y validados. Toda esta información debe formar parte de la documentación de mantenimiento permanente del sistema, evitando improvisaciones artesanales durante la fase de operación.
+
+[Evaluación de Recursos Técnicos y Pruebas Tempranas de Integración]
+
+En la evaluación e integración de aplicaciones comerciales (COTS) o componentes existentes, el ingeniero no necesariamente programa la infraestructura técnica desde cero, ya que esta viene provista por las herramientas comerciales. Sin embargo, el ingeniero debe redactar los requerimientos técnicos y definir los escenarios de prueba para demostrar el cumplimiento real en el entorno del cliente.
+
+No basta con que la documentación del proveedor comercial afirme que dos herramientas se comunican de forma nativa. La compatibilidad y la factibilidad técnica deben ponerse a prueba en la práctica durante la Etapa de Análisis mediante la creación de ambientes de simulación.
+
+En estos ambientes de prueba se simula el entorno operativo real sometiendo los componentes a cargas de estrés, volumen de peticiones e intercambio de datos. Si al realizar una prueba temprana en Análisis se descubre que una herramienta comercial no se integra según lo esperado, el equipo dispone de tiempo suficiente para seleccionar una alternativa comercial equivalente. Si estas verificaciones se postergan hasta la Etapa de Implementación, se corren riesgos severos de sobrecostos y retrasos en el horizonte de tiempo.
+
+[Priorización de Requerimientos Funcionales por Iteraciones]
+
+Existe una regla metodológica fundamental respecto a la priorización: Los Requerimientos No Funcionales (Técnicos) NO SE PRIORIZAN por iteraciones. Todos los requerimientos técnicos de infraestructura, seguridad y comunicación deben estar plenamente operativos para que la solución informática pueda funcionar. Lo que SÍ SE PRIORIZA por iteraciones son los REQUERIMIENTOS FUNCIONALES.
+
+Para priorizar los Requerimientos Funcionales, se cruzan las Actividades del Proceso de Negocio contra los Requerimientos Funcionales redactados (mediante la Matriz RTM o tabla Actividades vs. Requerimientos). Se identifica cuáles actividades del negocio aportan el mayor valor al cliente o mercado (prioridad 1, prioridad 2), y los requerimientos funcionales asociados a esas actividades de mayor valor se asignan a la Iteración 1 del desarrollo.
+
+De esta manera, al finalizar la Iteración 1 se obtiene una primera versión funcional del software (un prototipo o versión mínima operable) que genera valor tangible y utilizable por el mercado, postergando los requerimientos funcionales de apoyo para la Iteración 2 o Iteración 3.
+
+[Reutilización de Componentes y Gobernanza de Software]
+
+La reutilización de piezas y componentes de software representa un activo fundamental para la empresa de desarrollo. Salvo que hayamos sido contratados bajo una cláusula de exclusividad absoluta —lo cual es poco común en el mercado—, el código, los objetos, las configuraciones y los componentes que desarrollamos o adaptamos forman parte de la base de conocimiento de la empresa. Estos componentes se integran a nuestro inventario técnico para ser combinados y reutilizados en proyectos o clientes futuros.
+
+Esto aplica tanto a nivel individual para el profesional como a nivel organizacional para las empresas de software. Al construir soluciones sobre arquitecturas modulares o al integrar herramientas COTS, la empresa acumula activos de software que reducen drásticamente los tiempos de desarrollo en proyectos venideros.
+
+[Simulación y Validación Temprana de Requerimientos No Funcionales]
+
+Al definir los Requerimientos No Funcionales (Técnicos), cada uno de ellos debe contar con su diseño técnico, sus métricas de evaluación, sus pruebas y al menos tres o cuatro corridas de prueba en periodos de tiempo simulados. Esta disciplina es la que garantiza que el requerimiento técnico está realmente controlado y listo para producción.
+
+Las dos actividades fundamentales de la Etapa de Análisis son: definir los Requerimientos Funcionales y definir los Requerimientos No Funcionales. La definición de los Requerimientos No Funcionales implica obligatoriamente la simulación y prueba desde la propia fase de análisis, a pesar de no haber entrado todavía a la etapa de implementación.
+
+Por ejemplo, si se requiere verificar el rendimiento de un repositorio de datos, no se espera a estar en implementación con la base de datos definitiva poblada; desde Análisis se construyen prototipos a escala reducida o esquemas de simulación para medir la velocidad de consulta e intercambio de información. Cada requerimiento técnico debe ser probado en ambientes de simulación para ingresar con garantías a la Etapa de Implementación.
+
+Si para cumplir un requerimiento se requiere configurar o programar un módulo de integración adicional, dicha actividad debe tipificarse claramente como una tarea de implementación (que abarca configurar, instalar, probar y programar). Asimismo, este nuevo componente derivará sus propios requerimientos no funcionales de mantenibilidad y seguridad que deberán incorporarse a la documentación técnica del sistema.
+
+[Sintaxis Formal y Atributos de Calidad de los Requerimientos]
+
+Para redactar los requerimientos se debe utilizar un lenguaje llano, directo e impersonal, evitando construcciones en primera persona como "yo quiero" o "el usuario desea". La redacción debe ser atómica y enfocada en el producto o acción informáticos: **"El sistema debe + [Verbo en infinitivo] + [Producto o acción clara del negocio]"**.
+
+Por ejemplo, al redactar "Construir un módulo de registro", la palabra 'módulo' representa el producto informático tangible a entregar. Las especificaciones detalladas de dicho módulo (los campos, estilos e interfaces) constituyen la etapa de Diseño.
+
+¿Qué debe garantizar la tecnología de información desde el punto de vista del usuario? Garantizar el acceso oportuno, confiable y seguro a la información. Si el usuario no puede acceder a los datos, si la interfaz experimenta tiempos de latencia excesivos o si la información procesada no se guarda de forma persistente, la solución informática carece de viabilidad técnica. A resolver esos factores de calidad responden los Requerimientos No Funcionales: tiempos de respuesta en pantalla, velocidad de transacciones, almacenamiento persistente, control de acceso y protocolos de seguridad.
+
+En cuanto al estándar de redacción, los parámetros métricos específicos (como responder en menos de 5 segundos o 500 milisegundos) se ajustan según el contexto operativo del proyecto, pero la estructura del requerimiento y la batería de pruebas asociadas se mantienen estandarizadas.
+
+En la Etapa de Implementación se ejecutan las Pruebas de Aceptación con los usuarios potenciales del grupo piloto. Los usuarios potenciales son los encargados de validar operativamente la solución en el entorno real de trabajo para certificar el cumplimiento de los requerimientos.
+
+[El Acuerdo Profesional y la Gobernanza con el Cliente]
+
+Toda la Etapa de Análisis y la especificación de requisitos debe contar con el acuerdo explícito y la validación conjunta entre las dos partes involucradas: el Cliente (o mercado objetivo) y la Empresa de Desarrollo de Software.
+
+Aunque la lista de requerimientos no constituye un contrato legal estricto, representa el compromiso profesional mutuo sobre el alcance del trabajo. En el ejercicio profesional de la ingeniería de software no se trabaja bajo esquemas informales donde el cliente cambia continuamente las reglas o exige añadir funcionalidades arbitrarias sobre la marcha sin evaluar su impacto.
+
+Cuando un cliente requiere una nueva funcionalidad que no estaba contemplada en la especificación de requisitos aprobada, se debe iniciar un nuevo ciclo de análisis y planificación. La lista de requerimientos acordada protege la relación profesional: la empresa se compromete a entregar los productos especificados en los tiempos pactados y el cliente se compromete a colaborar en las pruebas y validar los entregables.
+
+Asimismo, en el ámbito profesional de la ingeniería no se cobra por "tiempo a disposición" ni por horas de presencia, sino por trabajo realizado y entregables construidos dentro de los plazos establecidos.
+
+[Actualización del Plan del Proyecto y Gestión del Esfuerzo]
+
+La tercera actividad fundamental de la Etapa de Análisis (dentro de la Fase 1 del CVDS) es la actualización del Plan del Proyecto. El plan de trabajo es un instrumento dinámico que debe ajustarse a medida que se avanza en el conocimiento del dominio y en la definición detallada del alcance.
+
+Al inicio del proyecto se estiman márgenes de holgura razonables. A medida que se especifican los requerimientos y se evalúan las aplicaciones comerciales (COTS), el plan se recalibra para reflejar con precisión el esfuerzo real y los hitos de entrega.
+
+La gestión del proyecto exige control. Si un proceso no está bajo control de ingeniería, no se puede gestionar ni optimizar. Cuando se logra el control sobre las tareas y los requerimientos, el equipo puede reducir tiempos de ejecución basándose en la experiencia previa y en la reutilización de componentes técnicos.
+
+[El Entregable SRS (ISO/IEC/IEEE 29148) y las Plantillas Estándar]
+
+El entregable formal de la Etapa de Análisis es el documento de **Especificación de Requisitos de Software (SRS - Software Requirements Specification)**, el cual se rige formalmente por la norma **ISO/IEC/IEEE 29148:2018**.
+
+El SRS es un documento estrictamente técnico destinado al equipo de ingeniería de software y a los evaluadores de calidad. No es un folleto comercial ni una guía general para el cliente. Su estructura organiza de forma rigurosa la totalidad de las necesidades funcionales y no funcionales de la solución informática.
+
+Las plantillas normativas (como las provistas por la norma ISO) constituyen sugerencias estructuradas. Cada empresa de desarrollo puede adaptar la plantilla a su marco de trabajo, siempre que mantenga la trazabilidad, la atomicidad en la redacción y la clasificación estandarizada de los requisitos.
+
+[Técnicas de Clasificación: PIECES e ISO 9126 / ISO 25010]
+
+Para organizar y auditar el catálogo de requisitos en el SRS, se aplican dos técnicas de clasificación obligatorias:
+
+1. **Clasificación en la Matriz PIECES**: Se clasifican la totalidad de los requerimientos (funcionales y no funcionales) bajo las 6 dimensiones del modelo:
+   - **P**erformance (Rendimiento y tiempos de respuesta).
+   - **I**nformation (Entradas, salidas, contenidos y almacenamiento de información).
+   - **E**conomics (Reducción de costos o control de presupuestos).
+   - **C**ontrol / Security (Seguridad, cifrado, permisos y control de acceso).
+   - **E**fficiency (Eficiencia operativa y optimización de tareas).
+   - **S**ervice (Servicio al usuario, usabilidad y soporte).
+
+2. **Clasificación según la Norma ISO/IEC 9126 (e ISO/IEC 25010)**: Se clasifican exclusivamente los Requerimientos No Funcionales (Técnicos) en el primer nivel general de los 6 atributos de calidad del software:
+   - **Funcionalidad** (Adecuación funcional y seguridad).
+   - **Confiabilidad** (Tolerancia a fallas y madurez).
+   - **Facilidad de Uso / Usabilidad** (Interfaz y facilidad de aprendizaje).
+   - **Eficiencia / Eficiencia de Desempeño** (Comportamiento temporal y uso de recursos).
+   - **Facilidad de Mantenimiento / Mantenibilidad** (Modulariad y capacidad de prueba).
+   - **Portabilidad** (Independencia de entorno y capacidad de instalación).
+
+[Técnicas de Modelado Técnico de Procesos: Diagramas de Flujo, UML y BPMN]
+
+En la Etapa de Análisis se requiere elevar la representación del proceso de negocio a un nivel técnico formal. Para ello existen tres estándares principales de modelado:
+
+1. **Diagramas de Flujo de Procesos**: Muestran la secuencia lógica de tareas, eventos, puntos de decisión (rombos), entradas, salidas y roles.
+2. **Diagramas de Actividades de UML**: Notación estándar de ingeniería de software que organiza el flujo de trabajo mediante carriles de responsabilidad (*swimlanes*), actividades, barras de sincronización (paralelismo) y flujos de control de datos.
+3. **BPMN (Business Process Model and Notation)**: Notación estándar de alta precisión del Object Management Group (OMG) para la modelación de procesos de negocio ejecutables.
+
+Criterio de selección técnica: Si el proyecto contempla el desarrollo e implementación de un motor de flujo de trabajo (*workflow engine*) desde cero, la notación BPMN es la técnica adecuada por su capacidad de traducción a código ejecutable. Si el proyecto se basa en la evaluación e integración de aplicaciones comerciales preexistentes (COTS) —donde los flujos internos ya están construidos en las aplicaciones—, el **Diagrama de Actividades de UML** es la técnica óptima y suficiente, complementada con la especificación de las entradas, salidas y eventos de cada actividad.
+
+[Matriz de Evaluación COTS y Asignación de Pesos]
+
+Para los proyectos basados en integración COTS, el catálogo de Requisitos Funcionales y No Funcionales sirve como la matriz formal de criterios para auditar y calificar las aplicaciones comerciales seleccionadas (tanto la aplicación generalista de Back-Office como la especializada de Front-Office).
+
+Al construir la Matriz de Evaluación COTS:
+- Se deben asignar pesos o porcentajes de importancia a cada requerimiento, de modo que la suma total de los pesos sea igual al 100%.
+- Se debe otorgar una ponderación significativamente mayor a los Requerimientos Funcionales (especialmente a aquellos vinculados a los procesos primarios del negocio), los cuales deben representar al menos el 70% del peso total de la evaluación.
+- Los Requerimientos No Funcionales se ponderan con el porcentaje restante (por ejemplo, 30%), enfocándose en métricas críticas como tiempo de respuesta, cifrado y confiabilidad.
+- La calificación asignada a cada aplicación debe sustentarse objetivamente en las evidencias tangibles (capturas comentadas, pruebas de concepto y recorridos de interfaz) incluidas en los Apéndices del SRS.
+
+[Diagrama de Contexto, Modelo de Dominio y Modelado de Datos]
+
+En Análisis se construye el **Diagrama de Contexto** (bajo ISO/IEC/IEEE 42010), el cual delimita la frontera del sistema informático con su entorno. 
+
+El Diagrama de Contexto trata a la solución como un sistema abierto representado por una **Caja Negra Central** con bordes redondeados (que contiene el nombre del sistema integrado y la empresa desarrolladora). Alrededor se ubican las **Entidades Externas** (rectángulos) interconectadas mediante flechas de flujo de datos etiquetadas estrictamente con el **nombre del producto o documento de información** (ej. "Ficha del cliente", "Borrador del escrito").
+
+El Diagrama de Contexto se diferencia de un Modelo de Dominio o de un Diagrama Entidad-Relación (DER):
+- El Diagrama de Contexto es un modelo de frontera de negocio que muestra el intercambio de información con el medio ambiente.
+- El Modelo Entidad-Relación (DER) y la estructura lógica de bases de datos se reservan para la Etapa de Diseño Global, en caso de que se requiera construir una base de datos relacional persistente desde cero. Cuando se integran aplicaciones COTS, las estructuras de datos vienen predefinidas en las propias plataformas comerciales y su arquitectura se describe formalmente en la Etapa de Diseño.

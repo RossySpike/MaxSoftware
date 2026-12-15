@@ -1,0 +1,61 @@
+================================================================================
+CÁTEDRA DE INGENIERÍA DE REQUISITOS - UNIVERSIDAD CATÓLICA ANDRÉS BELLO (UCAB)
+TRANSCRIPCIÓN TÉCNICA CORREGIDA: CLASE 6 (PROF. LÚCIA CARDOSO)
+Tema: Etapa de Análisis, Alcance de Automatización, Requerimientos Funcionales y No Funcionales, Matriz RTM, PIECES, ISO 9126, Evaluación COTS y Diagrama de Contexto
+================================================================================
+
+--- 1. ENTRADA A LA ETAPA DE ANÁLISIS Y DELIMITACIÓN DEL ALCANCE DE AUTOMATIZACIÓN ---
+
+Ok, chicos, vamos a hablar formalmente de la Etapa de Análisis del Proceso de Desarrollo de Software (PDS). ¿Cuáles son los insumos de entrada, las actividades, entregables, técnicas y objetivos que nos guían?
+
+Acuérdense siempre: la Etapa de Análisis es la primera etapa técnica del desarrollo dentro de la Fase 1 del CVDS. Si llegamos al análisis es porque tenemos una oportunidad claramente identificada en la Etapa de Inicio, validada por una solución factible y una planificación general aprobada.
+
+La entrada obligatoria a la Etapa de Análisis son las Oportunidades de Negocio identificadas previamente. Pero las oportunidades no son una lista de deseos abstracta; representan las actividades y procesos de negocio a apoyar que nos servirán para medir el éxito de nuestro trabajo informático.
+
+En la declaración de oportunidad del Documento de Visión definimos los procesos de negocio a nivel general. Ahora en Análisis debemos documentar de forma explícita el ALCANCE DE LA AUTOMATIZACIÓN. En la mayoría de los proyectos reales no se automatiza un proceso de negocio al 100% de punta a punta, sino de forma parcial: captura y procesamiento, procesamiento y almacenamiento, o almacenamiento y distribución de salidas. Es decir, debemos definir cuántas entradas se capturan automáticamente, cuántos reportes o salidas se construyen y cuál es el flujo de información parcial.
+
+--- 2. MODELADO DE PROCESOS DE NEGOCIO EN ANÁLISIS ---
+
+El primer trabajo formal de Análisis es modelar el proceso de negocio. Si en la Etapa de Inicio hicieron una descripción informal o general del proceso, ahora en Análisis es OBLIGATORIO formalizar el modelo de proceso de negocio desde una perspectiva técnica.
+
+¿A qué nos referimos con un modelado técnico del proceso de negocio? No se meten herramientas de TI, no se meten recursos tecnológicos ni sistemas todavía (no existen 'rol sistema' ni 'software' en el proceso de negocio puro). Debemos identificar con precisión: las entradas del proceso, el flujo secuencial de actividades, la información parcial que se genera entre pasos, las salidas esperables del negocio y los roles humanos responsables de cada tarea.
+
+Para representar esto utilizaremos técnicas estandarizadas de modelado de procesos: Diagramas de Flujo de Procesos clásicos, Diagramas de Actividades de UML o la notación BPMN (Business Process Model and Notation). La notación estandarizada garantiza que cualquier profesional interprete el modelo de la misma manera, independientemente de quién lo haya dibujado.
+
+--- 3. REDACCIÓN Y DEFINICIÓN DE REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES ---
+
+Una vez delimitado el proceso de negocio, el ingeniero procede a redactar los REQUERIMIENTOS FUNCIONALES. Cada requerimiento funcional representa una tarea automatizada y debe derivar directamente en un producto informático concreto y verificable (un formulario de captura, un algoritmo de procesamiento, una estructura de almacenamiento o un reporte de salida).
+
+Regla fundamental de redacción: Los requerimientos funcionales deben redactarse en lenguaje plano, directo y sin ambigüedades (sintaxis formal: Verbo atómico + Producto/Acción clara del negocio). Por ejemplo, 'Construir el formulario de registro de clientes' o 'Generar el reporte consolidado de expedientes'. Debemos evitar requerimientos compuestos o 'monolíticos' que abarquen captura, almacenamiento y cuatro salidas al mismo tiempo; debemos atomizarlos en requerimientos individuales bien definidos.
+
+Por su parte, los REQUERIMIENTOS NO FUNCIONALES (Técnicos) garantizan la viabilidad operativa del software. Responden a las necesidades técnicas que permiten al usuario utilizar el recurso informático: tiempos de respuesta en transacciones, almacenamiento persistente de datos, disponibilidad, portabilidad, seguridad y control de acceso. Todos los requerimientos técnicos se construyen alrededor del soporte a las funcionalidades del negocio.
+
+--- 4. MATRIZ DE TRAZABILIDAD DE REQUISITOS (RTM) Y PRIORIZACIÓN EN ITERACIONES ---
+
+Para garantizar que la solución sea completa, se construye la Matriz de Trazabilidad cruzando las Actividades del Proceso de Negocio contra los Requerimientos Funcionales y No Funcionales. Esto nos permite verificar que todos los procesos a apoyar estén cubiertos por el software y que no existan requerimientos aislados o sin justificación.
+
+En cuanto a la priorización: Los Requerimientos No Funcionales (Técnicos) NO SE PRIORIZAN por iteraciones. Toda la infraestructura técnica, de seguridad y de integración debe estar disponible al 100% para que el sistema funcione. Lo que se prioriza por iteraciones son los REQUERIMIENTOS FUNCIONALES.
+
+Al priorizar los requerimientos funcionales según el valor que aportan al usuario o cliente, organizamos las iteraciones del desarrollo: la Iteración 1 incluirá los requerimientos vinculados a las actividades primarias de mayor valor, produciendo una primera versión funcional de valor utilizable por el mercado.
+
+--- 5. CLASIFICACIÓN MULTIDIMENSIONAL (PIECES E ISO/IEC 9126 / ISO 25010 / SQUARE) ---
+
+Una vez redactada la lista general de requerimientos, aplicamos las técnicas formales de clasificación:
+
+1. Matriz PIECES: Clasificamos la totalidad de los requerimientos (funcionales y técnicos) en sus 6 dimensiones: Performance (Tiempos de respuesta), Information (Información del negocio y salidas), Economics (Beneficios e inversiones), Control/Security (Seguridad y controles de acceso), Efficiency (Uso eficiente de recursos) y Service (Servicio y usabilidad para el cliente). La mayoría de los requerimientos de información deben ser también de economía para justificar que el software es una inversión real.
+
+2. Norma ISO/IEC 9126 (o ISO 25010 / SQUARE): Tomamos exclusivamente los Requerimientos No Funcionales y los agrupamos bajo las 6 características de calidad del producto software: Funcionalidad, Confiabilidad, Facilidad de Uso (Usabilidad), Eficiencia, Facilidad de Mantenimiento y Portabilidad. Esto garantiza internacionalmente que nuestro producto cumple con los estándares de calidad esperados.
+
+--- 6. EVALUACIÓN FORMAL DE APLICACIONES COMERCIALES (COTS) Y PRUEBAS CON USUARIOS ---
+
+En proyectos donde se integran aplicaciones comerciales existentes (COTS) como CryptPad y Prudencia.ai, la lista completa de requerimientos funcionales y no funcionales se convierte en la MATRIZ DE CRITERIOS DE EVALUACIÓN.
+
+Cada requerimiento recibe un peso o porcentaje de importancia (cuya suma total debe dar el 100%). Los requerimientos funcionales vinculados a los procesos primarios o al core del negocio deben llevar el mayor peso ponderado (por ejemplo, más del 70% del peso total), mientras que los de apoyo llevan el porcentaje restante.
+
+Para auditar el grado de cumplimiento (calificación de 1 a 5), la evaluación no se hace en teoría: se realiza una demostración o prueba en vivo con USUARIOS POTENCIALES REPRESENTATIVOS (usuarios dolientes del negocio, como paralegales o abogados). Observando cómo el usuario ejecuta las tareas en las herramientas, el equipo obtiene las métricas y la justificación objetiva para los pesos y calificaciones que se plasman en el documento de requerimientos.
+
+--- 7. ACTORES, DIAGRAMA DE CONTEXTO Y ESPECIFICACIÓN SRS ---
+
+Por último, se especifica el Catálogo de Actores (roles humanos y sistemas externos) y se elabora el DIAGRAMA DE CONTEXTO. El Diagrama de Contexto delimita la frontera del sistema informático, mostrando los flujos de información entre los actores externos y la caja del sistema software.
+
+Todos estos resultados se consolidan en el entregable formal de la etapa: la ESPECIFICACIÓN DE REQUISITOS DE SOFTWARE (SRS o ERS). El SRS es un documento estrictamente técnico diseñado para el equipo de desarrollo, arquitectura y pruebas (SQA), constituyendo la línea base permanente para el mantenimiento y auditoría del software durante todo su ciclo de vida.

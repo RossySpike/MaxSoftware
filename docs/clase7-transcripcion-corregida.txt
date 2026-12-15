@@ -1,0 +1,74 @@
+================================================================================
+CÁTEDRA DE INGENIERÍA DE REQUISITOS - UNIVERSIDAD CATÓLICA ANDRÉS BELLO (UCAB)
+TRANSCRIPCIÓN TÉCNICA CORREGIDA: CLASE 7 (PROF. LÚCIA CARDOSO)
+Tema: Evaluación COTS, Estructura del SRS, Clasificación PIECES / ISO 9126, Diagrama de Contexto, Actores, Casos de Uso e Historias de Usuario
+================================================================================
+
+--- 1. ENTRADA A LA ETAPA DE ANÁLISIS Y EVALUACIÓN DE HERRAMIENTAS COMERCIALES (COTS) ---
+
+Ok, chicos, vamos a ponernos al día con la evaluación de las herramientas comerciales (COTS) y la estructuración del documento SRS (Software Requirements Specification).
+
+Como saben, en nuestro proyecto de desarrollo no vamos a programar una solución desde cero, sino que vamos a integrar soluciones comerciales disponibles en el mercado. Por eso, el primer trabajo formal de Análisis es realizar la EVALUACIÓN DE APLICACIONES COMERCIALES (COTS).
+
+¿Cómo se estructura esta evaluación? Cada empresa de desarrollo tiene que definir dos aplicaciones:
+1. Una Aplicación Generalista (Back-Office / OAS): orientada a los procesos de apoyo o secundarios (gestión documental, formularios, archivo cifrado, control visual de tareas, ej. CryptPad).
+2. Una Aplicación Especializada (Front-Office / LegalTech con IA): orientada a los procesos primarios o sustantivos del negocio (lectura analítica de expedientes, RAG, resumen de contratos y generación de borradores, ej. Prudencia.ai).
+
+La evaluación de cada herramienta la realiza la pareja de trabajo responsable (Analistas Funcionales para la generalista; Arquitecto y Desarrollador para la especializada). Los requerimientos funcionales y no funcionales redactados previamente sirven como la MATRIZ DE CRITERIOS DE EVALUACIÓN.
+
+A cada requerimiento se le asigna un peso relativo (donde la suma de pesos para los requerimientos funcionales de los procesos primarios lleva la mayor ponderación) y se evalúa el grado de cumplimiento de la aplicación en una escala definida.
+
+En los APÉNDICES DEL SRS se debe incluir toda la EVIDENCIA TANGIBLE de la evaluación realizada: capturas de pantalla comentadas, recorridos de interfaz, pruebas de concepto y documentación técnica que sustenten la calificación asignada. Nada de colocar enlaces web a videos externos o links que nadie va a revisar; la evidencia debe formar parte del documento PDF en los apéndices.
+
+--- 2. ESTRUCTURA MAESTRA DEL DOCUMENTO SRS (ESPECIFICACIÓN DE REQUISITOS DE SOFTWARE) ---
+
+Para garantizar el cumplimiento de los estándares normativos (ISO/IEC/IEEE 29148:2018 e ISO/IEC 25010:2011), el documento SRS debe organizarse en una secuencia lógica y coherente:
+
+1. Redacción de Requerimientos Funcionales y No Funcionales: Lista atómica y unívoca de requerimientos redactados en lenguaje plano (Verbo atómico + Producto/Acción clara del negocio).
+2. Matrices de Evaluación de Herramientas COTS: Cuadros de evaluación cuantitativa del grado de cumplimiento de los requerimientos por cada una de las dos aplicaciones seleccionadas.
+3. Clasificación Multidimensional PIECES: Evaluación de la totalidad de los requerimientos bajo las 6 dimensiones del modelo PIECES (Performance, Information, Economics, Control/Security, Efficiency, Service).
+4. Clasificación de Requerimientos No Funcionales según ISO 9126 / ISO 25010: Agrupamiento de los requerimientos técnicos exclusivamente bajo los 6 atributos principales de calidad: Funcionalidad, Confiabilidad, Usabilidad (Facilidad de Uso), Eficiencia, Mantenibilidad (Facilidad de Mantenimiento) y Portabilidad. Para efectos del proyecto, basta con clasificar en el primer nivel general de la norma, sin necesidad de desglosar subatributos detallados.
+5. Diagrama de Contexto (ISO 42010): Especificación de las fronteras e interfaces del sistema informático con su entorno.
+6. Catálogo de Actores y Diagrama de Casos de Uso / Historias de Usuario: Especificación de la interacción entre los roles humanos y las funcionalidades del sistema.
+7. Modelado Técnico de Procesos de Negocio: Diagramas de Actividades de UML o notación BPMN que detallan las entradas, transformaciones, salidas y eventos de las actividades automatizadas.
+
+--- 3. DIAGRAMA DE CONTEXTO: MODELO DE DOMINIO Y SISTEMA ABIERTO (ISO/IEC/IEEE 42010) ---
+
+El DIAGRAMA DE CONTEXTO es una herramienta fundamental en Análisis que representa al Sistema de Información (SI) como un SISTEMA ABIERTO en constante intercambio de información con su medio ambiente o entorno operativo.
+
+Reglas formales de construcción del Diagrama de Contexto:
+• La Caja Central (Bordes Redondeados): Representa al Sistema de Información propuesto y a la organización dueña del software. En esta etapa de Análisis, la caja central incluye la denominación general del sistema informático integrado; no se especifica adentro cuál herramienta comercial particular genera cada salida, ya que la caja representa a la solución completa como una caja negra hacia el exterior.
+• Entidades Externas (Cajas Rectangulares): Representan el medio ambiente del sistema (Clientes, Proveedores, Entes Reguladores/Tributarios como el SENIAT, Bancos o Sistemas Externos).
+• Flechas de Flujo de Datos: Representan el intercambio de información entre el sistema y el entorno. La dirección de la flecha indica si es una ENTRADA recibida por el sistema o una SALIDA generada hacia el entorno.
+• Regla estricta de etiquetado de flechas: Cada flecha DEBE etiquetarse exclusivamente con el NOMBRE DEL PRODUCTO O DOCUMENTO DE INFORMACIÓN (ej. 'Solicitud de admisión', 'Expediente digital', 'Reporte consolidado de hechos', 'Factura', 'Cotización'). Queda estrictamente prohibido usar verbos (como 'enviar', 'recibir', 'pedir') o términos vagos (como 'información' o 'datos').
+
+El análisis del entorno es crucial: si una entidad externa (como un ente tributario o cliente corporativo) exige un formato específico de salida, el software debe incorporar ese requerimiento técnico dentro de sus funcionalidades de exportación.
+
+--- 4. CATÁLOGO DE ACTORES, DIAGRAMA DE CASOS DE USO E HISTORIAS DE USUARIO ---
+
+El modelado de interacción en Análisis requiere definir quiénes usan el sistema y qué tareas ejecutan:
+
+1. Catálogo de Actores:
+   • Un ACTOR es un rol desempeñado por una persona humana (o en casos específicos, otro sistema informático externo) que interactúa directamente con el software.
+   • Los actores derivan obligatoriamente de los roles identificados en los diagramas de procesos de negocio (ej. 'Paralegal Senior', 'Abogado Supervisor', 'Cliente').
+   • Una organización o empresa externa NO es un actor; los actores son las personas que ocupan roles dentro de esa organización y operan el sistema.
+
+2. Aplicación de la Técnica de Casos de Uso e Historias de Usuario en Análisis:
+   • En la Etapa de Análisis NO se elaboran las plantillas detalladas de casos de uso (esas plantillas algorítmicas con flujo normal, alternativo y postcondiciones pertenecen a la Etapa de Diseño Global).
+   • En Análisis se presenta la lista de actores y el DIAGRAMA DE CASOS DE USO (o en su defecto, la Matriz de HISTORIAS DE USUARIO con sintaxis: 'Como [Rol], quiero [Funcionalidad], para [Beneficio]', acompañada de criterios de aceptación verificables).
+   • Cada caso de uso o historia de usuario debe guardar trazabilidad con un requerimiento funcional identificado previamente en PIECES o en los diagramas de procesos.
+
+--- 5. DIFERENCIACIÓN DE REQUERIMIENTOS TÉCNICOS: RENDIMIENTO (PERFORMANCE) VS. REGLAS DE NEGOCIO ---
+
+Es vital no confundir los requerimientos técnicos de infraestructura con las reglas o tiempos de negocio:
+
+• Requisito de Negocio (Regla de Proceso): "El abogado necesita recibir el borrador del contrato en menos de 2 horas tras la entrevista inicial". Esto representa un tiempo de proceso humano/operativo dentro de la firma de abogados.
+• Requerimiento Técnico de Rendimiento (Performance): "El tiempo de respuesta del sistema informático para procesar la consulta RAG y generar el resumen del expediente no debe exceder los 5 segundos por documento PDF de hasta 50 páginas".
+• Los requerimientos de rendimiento (Performance) se enfocan estrictamente en la eficiencia de cómputo: tiempos de respuesta en transacciones, velocidad de renderizado de interfaces, velocidad de consulta en bases de datos, tiempos de respaldo y recuperación ante fallos.
+
+--- 6. RECOMENDACIONES FINALES PARA LA REDACCIÓN Y REVISIÓN DEL SRS ---
+
+• Mantener una sintaxis atómica, unívoca y verificable en cada requerimiento.
+• Garantizar la Matriz de Trazabilidad de Requisitos (RTM) bidireccional: Proceso de Negocio <-> Requerimiento Funcional <-> Requerimiento No Funcional <-> Herramienta COTS <-> Binomio Responsable.
+• Integrar en los Apéndices todas las evidencias de la evaluación práctica de CryptPad y Prudencia.ai.
+================================================================================
