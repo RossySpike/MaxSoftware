@@ -37,7 +37,7 @@
       actions: [
         { kind: 'link', key: 'formulario', label: 'Abrir formulario de admisión' }
       ],
-      note: 'El código del caso se consolida al registrarlo en el formulario de admisión de CryptPad.'
+      note: 'El código de caso oficial se genera en Prudencia.ai y se consolida en el formulario de admisión de CryptPad.'
     },
     {
       id: 'P6',
@@ -118,6 +118,72 @@
       note: 'Las alertas preventivas de 72 horas se configuran y revisan en el Calendario de CryptPad.'
     }
   ];
+
+  // Flujo de valor completo: de la solicitud del cliente a la entrega al abogado supervisor.
+  const VALUE_FLOW_ORDER = ['P5', 'P6', 'P1', 'P2', 'P3', 'P4', 'P7'];
+
+  function getContentProcess(processId) {
+    for (let i = 0; i < PROCESSES.length; i += 1) {
+      if (PROCESSES[i].id === processId) return PROCESSES[i];
+    }
+    return null;
+  }
+
+  function buildFlowStage(id, number, title, lead, processIds) {
+    const processTitles = [];
+    const tools = [];
+    processIds.forEach(function (processId) {
+      const process = getContentProcess(processId);
+      if (!process) return;
+      processTitles.push(process.title);
+      (process.tools || []).forEach(function (tool) {
+        if (tools.indexOf(tool) === -1) tools.push(tool);
+      });
+    });
+    return {
+      id: id,
+      number: number,
+      title: title,
+      lead: lead,
+      processIds: processIds.slice(),
+      processTitles: processTitles,
+      tools: tools
+    };
+  }
+
+  const VALUE_FLOW = {
+    title: 'Flujo de valor',
+    eyebrow: 'Recorrido completo',
+    overviewEyebrow: 'De la solicitud a la entrega',
+    overviewLead: 'Tres etapas y siete procesos que alternan CryptPad y Prudencia.ai, desde la solicitud del cliente hasta la entrega al abogado supervisor.',
+    workspaceLead: 'Siete procesos en tres etapas: CryptPad y Prudencia.ai se alternan hasta la entrega al abogado supervisor.',
+    steps: VALUE_FLOW_ORDER.map(function (processId, index) {
+      const process = getContentProcess(processId);
+      return {
+        id: processId,
+        number: index + 1,
+        title: process ? process.title : '',
+        tools: process ? process.tools.slice() : []
+      };
+    }),
+    returnStep: {
+      processId: 'P6',
+      after: 'P4',
+      before: 'P7',
+      folder: '04_Borradores_Escritos',
+      tool: 'CryptPad',
+      label: 'Retorno al expediente',
+      workspaceLead: 'el DOCX de la redacción asistida se guarda en',
+      overviewLead: 'el borrador DOCX de la redacción asistida se guarda en',
+      suffix: 'antes del control y la entrega.'
+    },
+    overviewStages: [
+      buildFlowStage('admision', 1, 'Admisión y Expediente', 'Registro del cliente, carpeta cifrada e Índice Maestro.', ['P5', 'P6']),
+      buildFlowStage('analisis', 2, 'Análisis Jurídico IA', 'Cuatro análisis con citas verificables en Prudencia.ai.', ['P1', 'P2', 'P3', 'P4']),
+      buildFlowStage('entrega', 3, 'Control y Entrega', 'Seguimiento de plazos, checklist manual y entrega al abogado supervisor.', ['P7'])
+    ],
+    close: 'La checklist manual habilita la marca «Listo para abogado»; la aprobación y la firma se realizan fuera del portal.'
+  };
 
   // Biblioteca de prompts (línea base del Anexo A, en estado de respaldo).
   const PROMPTS = [
@@ -239,7 +305,7 @@
     extensions: ['.docx', '.pdf']
   };
 
-  const api = { STAGES, PROCESSES, PROMPTS, NAMING_OPTIONS };
+  const api = { STAGES, PROCESSES, PROMPTS, NAMING_OPTIONS, VALUE_FLOW };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (root) root.MAX_HUB_CONTENT = api;
 })(typeof window !== 'undefined' ? window : null);

@@ -7,7 +7,7 @@
 
   var Core = window.MaxHubCore;
   var CONTENT = window.MAX_HUB_CONTENT || {
-    STAGES: [], PROCESSES: [], PROMPTS: [],
+    STAGES: [], PROCESSES: [], PROMPTS: [], VALUE_FLOW: null,
     NAMING_OPTIONS: { processes: [], docTypes: [], extensions: [] }
   };
   if (!Core) return;
@@ -208,6 +208,75 @@
       '</footer>';
   }
 
+  function renderValueToolBadges(tools) {
+    return (tools || []).map(function (tool) {
+      return '<span class="tool-badge" data-tool="' + escapeHtml(tool) + '">' + escapeHtml(tool) + '</span>';
+    }).join('');
+  }
+
+  function renderValueOverview() {
+    var flow = CONTENT.VALUE_FLOW;
+    if (!flow) return '';
+    var stages = (flow.overviewStages || []).map(function (stage) {
+      var processList = (stage.processTitles || []).map(function (title) {
+        return '<li>' + escapeHtml(title) + '</li>';
+      }).join('');
+      return '<li class="overview-stage" data-overview-stage="' + escapeHtml(stage.id) + '">' +
+        '<span class="overview-stage-number" aria-hidden="true">' + escapeHtml(stage.number) + '</span>' +
+        '<h3>' + escapeHtml(stage.title) + '</h3>' +
+        '<p class="overview-stage-lead">' + escapeHtml(stage.lead) + '</p>' +
+        renderValueToolBadges(stage.tools) +
+        '<ul class="overview-process-list">' + processList + '</ul>' +
+        '</li>';
+    }).join('');
+    var returnStep = flow.returnStep || {};
+    return '<section class="value-overview" id="value-overview" aria-labelledby="value-overview-heading">' +
+      '<div class="value-overview-head">' +
+      '<p class="value-section-eyebrow">' + escapeHtml(flow.overviewEyebrow) + '</p>' +
+      '<h2 id="value-overview-heading">' + escapeHtml(flow.title) + '</h2>' +
+      '<p class="value-overview-lead">' + escapeHtml(flow.overviewLead) + '</p>' +
+      '</div>' +
+      '<ol class="value-overview-stages">' + stages + '</ol>' +
+      '<p class="value-overview-return"><strong>' + escapeHtml(returnStep.label) + ':</strong> ' +
+      escapeHtml(returnStep.overviewLead) + ' <code>' + escapeHtml(returnStep.folder) + '</code> (' +
+      escapeHtml(returnStep.tool) + ') ' + escapeHtml(returnStep.suffix) + '</p>' +
+      '<p class="value-overview-close">' + escapeHtml(flow.close) + '</p>' +
+      '</section>';
+  }
+
+  function renderValueFlow() {
+    var flow = CONTENT.VALUE_FLOW;
+    if (!flow) return '';
+    var returnStep = flow.returnStep || {};
+    var items = [];
+    (flow.steps || []).forEach(function (step) {
+      items.push('<li class="value-step" data-flow-step="' + escapeHtml(step.id) + '">' +
+        '<span class="value-step-number" aria-hidden="true">' + escapeHtml(step.number) + '</span>' +
+        '<span class="value-step-body">' +
+        '<span class="value-step-title">' + escapeHtml(step.title) + '</span>' +
+        '<span class="value-step-tools">' + renderValueToolBadges(step.tools) + '</span>' +
+        '</span>' +
+        '</li>');
+      if (returnStep.after && step.id === returnStep.after) {
+        items.push('<li class="value-return" data-flow-return="' + escapeHtml(returnStep.processId) + '">' +
+          '<span class="value-return-icon" aria-hidden="true">↩</span>' +
+          '<span class="value-return-text"><strong>' + escapeHtml(returnStep.label) + ':</strong> ' +
+          escapeHtml(returnStep.workspaceLead) + ' <code>' + escapeHtml(returnStep.folder) + '</code> (' +
+          escapeHtml(returnStep.tool) + ') ' + escapeHtml(returnStep.suffix) + '</span>' +
+          '</li>');
+      }
+    });
+    return '<section class="value-flow" id="value-flow" aria-labelledby="value-flow-heading">' +
+      '<div class="value-flow-head">' +
+      '<p class="value-section-eyebrow">' + escapeHtml(flow.eyebrow) + '</p>' +
+      '<h2 id="value-flow-heading">' + escapeHtml(flow.title) + '</h2>' +
+      '<p class="value-flow-lead">' + escapeHtml(flow.workspaceLead) + '</p>' +
+      '</div>' +
+      '<ol class="value-flow-list">' + items.join('') + '</ol>' +
+      '<p class="value-flow-close">' + escapeHtml(flow.close) + '</p>' +
+      '</section>';
+  }
+
   function renderSelection() {
     var profiles = [
       {
@@ -239,6 +308,7 @@
       '<h1 tabindex="-1">¿Cómo vas a usar la suite?</h1>' +
       '<p class="view-lead">Elige el perfil con el que vas a recorrer el espacio de trabajo. La selección es una vista previa y no almacena datos.</p>' +
       '<nav class="profile-grid" aria-label="Perfiles disponibles">' + cards + '</nav>' +
+      renderValueOverview() +
       '</main>' +
       renderFooter();
   }
@@ -268,7 +338,7 @@
       return '<article class="supervision-card card" data-supervision-card="' + card.key + '">' +
         '<h2>' + escapeHtml(card.title) + '</h2>' +
         '<p class="card-description">' + escapeHtml(card.description) + '</p>' +
-        '<div class="tool-badges"><span class="tool-badge">CryptPad</span></div>' +
+        '<div class="tool-badges"><span class="tool-badge" data-tool="CryptPad">CryptPad</span></div>' +
         '<div class="process-actions">' + renderExternalAction(card.key, card.action, 'supervision-' + card.key, { primary: false }) + '</div>' +
         '</article>';
     }).join('');
@@ -293,7 +363,7 @@
       '</div>' +
       '<p class="process-description">' + escapeHtml(process.description) + '</p>' +
       '<div class="tool-badges">' + process.tools.map(function (tool) {
-        return '<span class="tool-badge">' + escapeHtml(tool) + '</span>';
+        return '<span class="tool-badge" data-tool="' + escapeHtml(tool) + '">' + escapeHtml(tool) + '</span>';
       }).join('') + '</div>';
 
     if (prompt) {
@@ -500,7 +570,7 @@
       '</div>' +
       '</div>' +
       '<p id="naming-helper" class="naming-helper">Completa los datos para generar el código y el nombre.</p>' +
-      '<p class="naming-registry">El código se consolida al registrarlo en el formulario de admisión de CryptPad.</p>' +
+      '<p class="naming-registry">El código de caso oficial se genera en Prudencia.ai y se consolida en el formulario de admisión de CryptPad.</p>' +
       '<p class="naming-root-note">Referencia para CryptPad; el portal no crea carpetas.</p>' +
       '</form>' +
       '</section>';
@@ -560,6 +630,7 @@
       '<h1 tabindex="-1">Espacio de trabajo</h1>' +
       '<p class="progress-help">El avance es manual y solo vive en esta sesión; no se sincroniza con CryptPad ni Prudencia.ai.</p>' +
       renderStageStepper(counters) +
+      renderValueFlow() +
       '<div class="workspace-layout">' +
       renderProcessMap(counters) +
       '<section class="stage-panel" aria-labelledby="stage-heading">' +

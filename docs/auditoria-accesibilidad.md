@@ -105,3 +105,12 @@ No quedan hallazgos graves o críticos abiertos. Las limitaciones de cobertura (
 | Reflujo, zoom y objetivos táctiles | «reflujo sin desplazamiento horizontal…», «zoom de texto al 200 %…», «objetivos táctiles de al menos 44 × 44 px…». |
 | Movimiento reducido y sin destellos | «movimiento reducido…». |
 | Axe-core sin violaciones graves ni críticas | «axe-core sin violaciones graves ni críticas en las seis vistas». |
+
+## 8. Actualización de la ronda 2026-12-16: flujo de valor estático
+
+La ronda 2026-12-16 añade dos secciones estáticas de «Flujo de valor»:
+
+- **Perfil (`#value-overview`):** resumen de las tres etapas y sus procesos.
+- **Espacio de trabajo (`#value-flow`):** barra de recorrido completa visible en las tres etapas, con los siete procesos en orden P5 → P6 → P1 → P2 → P3 → P4, el retorno del DOCX a `04_Borradores_Escritos` (CryptPad, gestión del expediente) y P7, más la nota de cierre.
+
+Ambas secciones usan listas ordenadas accesibles (`<ol>`/`<li>`), no introducen controles ni elementos enfocables nuevos, no muestran códigos `P1`–`P7` visibles y conservan los mismos contrastes y tokens D10, el reflujo sin desplazamiento horizontal y la gestión de foco del resto de la interfaz. Su cobertura automatizada se añade en `tests/e2e/value-flow.spec.js`. Los resultados finales de la suite de esta ronda (16/16 unitarias, 150 E2E aprobadas y 1 omitida, incluidas las pruebas de flujo de valor en Chromium y Firefox) quedan registrados en `docs/aceptacion.md`.

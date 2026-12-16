@@ -33,6 +33,8 @@ El paquete de entrega `portal/` contiene únicamente los archivos de ejecución 
 
 La selección de perfil es una **vista previa sin autenticación ni control de acceso**. «Cambiar de perfil» fija el perfil activo en nulo, navega a `#/perfil` y conserva en memoria el estado de cada rol sin mezclarlo; una recarga reinicia todo. Al volver al Asistente Legal se restaura su última etapa y su estado de sesión.
 
+La vista de selección incluye el resumen estático «Flujo de valor» (`#value-overview`) con las tres etapas y sus procesos, sin controles ni códigos internos visibles.
+
 ### Cliente (`#/cliente`)
 
 - Título: «Solicitud de consulta legal».
@@ -45,6 +47,7 @@ La selección de perfil es una **vista previa sin autenticación ni control de a
 - Cabecera con marca, aviso de demostración, «Caso de trabajo: Sin código de caso» (o el código válido generado) con la acción «Generar código de caso» cuando falta, y «Cambiar de perfil».
 - Aviso permanente: «Vista previa de perfil. Los permisos reales se aplican en CryptPad y Prudencia.ai.»
 - Indicador `nav` con tres pasos libres (sin bloqueos por progreso): **Admisión y Expediente**, **Análisis Jurídico IA** y **Control y Entrega**.
+- Debajo del indicador se muestra la barra estática «Flujo de valor» (`#value-flow`) en las tres etapas, con los siete procesos y el retorno del DOCX a `04_Borradores_Escritos`; no añade controles ni muestra códigos `P1`–`P7`.
 - Mapa del proceso con los siete procesos agrupados por etapa; en escritorio ocupa una columna lateral de 260 px y en anchos menores es un bloque desplegable `<details>`. Un clic/Enter en un proceso salta a su tarjeta y mueve el foco a su encabezado.
 - Las tarjetas se presentan en distribución 2 / 4 / 1 por etapa. En la etapa 1, debajo de P5 y P6, está el Asistente de nomenclatura. En la etapa 3, debajo de P7, está la sección «Control de calidad de entrega».
 - Deliberadamente fuera: aprobación local del abogado, edición de documentos, generación de reportes oficiales, firma, notificaciones y cualquier herramienta clonada.
@@ -59,6 +62,19 @@ La selección de perfil es una **vista previa sin autenticación ni control de a
 ## 4. Catálogo de etapas y procesos
 
 El catálogo vive en `content.js`. Los códigos internos `P1`–`P7` solo sirven para la lógica y la nomenclatura; no se muestran en títulos, navegación ni botones (la excepción visible son las opciones del selector de proceso del asistente y el nombre de archivo generado).
+
+### Flujo de valor
+
+El portal muestra el recorrido operativo completo en dos secciones estáticas, de solo lectura, sin controles nuevos (sin enlaces, botones, formularios ni elementos enfocables):
+
+- **Selección de perfil (`#value-overview`).** Resumen «De la solicitud a la entrega» con las tres etapas en orden: 1. Admisión y Expediente, 2. Análisis Jurídico IA y 3. Control y Entrega, cada una con sus procesos y herramientas.
+- **Espacio de trabajo (`#value-flow`).** Barra «Recorrido completo» visible en las tres etapas del Asistente Legal: Admisión y registro del cliente → Gestión y organización del expediente → Análisis de la entrevista inicial → Cronología y resumen → Revisión formal de contratos → Redacción asistida de borradores → retorno del DOCX a `04_Borradores_Escritos` (CryptPad, gestión del expediente) → Control, seguimiento de plazos y entrega.
+
+El orden real de los siete procesos es P5 → P6 → P1 → P2 → P3 → P4 → retorno a P6 → P7. El retorno del DOCX a `04_Borradores_Escritos` pertenece a la gestión del expediente (P6), no es un proceso adicional. La aprobación y la firma ocurren fuera del portal; la checklist manual de entrega es la que habilita la marca «Listo para abogado».
+
+Estas secciones no muestran los códigos internos `P1`–`P7`: solo el asistente de nomenclatura los usa en las opciones del selector de proceso y en el nombre de archivo generado. Conservan los contrastes y tokens D10, las listas ordenadas accesibles y el reflujo del resto de la interfaz.
+
+### Catálogo de etapas y procesos
 
 | Etapa | Proceso | Título visible | Finalidad resumida | Herramienta |
 |---|---|---|---|---|
@@ -112,13 +128,13 @@ Etiquetas visibles con tilde o texto compuesto: `Cronologia` → «Cronología»
 
 La cabecera muestra como «Caso de trabajo» el código válido actual, o «Sin código de caso» si alguna entrada deja de ser válida. Los botones «Copiar código», «Copiar nombre de archivo» y «Copiar carpeta sugerida» usan `aria-disabled` mientras no hay salida válida (no se ocultan ni se deshabilitan de forma nativa). La copia intenta `navigator.clipboard.writeText` en contexto seguro y recurre a un `<textarea>` temporal con `execCommand('copy')`; si todo falla, anuncia el fallo y deja el texto seleccionable sin confirmar un éxito falso.
 
-**CryptPad es el sistema de registro.** El código generado es una propuesta local que se consolida en el formulario de admisión de CryptPad; el portal no comprueba unicidad, no crea carpetas ni modifica el expediente.
+**Prudencia.ai genera el número de expediente oficial** en su página; el formulario de admisión de CryptPad lo consolida como registro. El código que genera el asistente de nomenclatura es una propuesta local normalizada; el portal no comprueba unicidad, no crea carpetas ni modifica el expediente.
 
 ## 6. Biblioteca de prompts y validación
 
 El catálogo está en `content.js` (arreglo `PROMPTS`) y las instrucciones de uso aparecen en las tarjetas de P1–P4 y P7 de la etapa 2 y 3. Contiene exactamente cinco plantillas: `p1`, `p2`, `p3`, `p4` y `p7`.
 
-Cada plantilla tiene: `id`, `process`, `version`, `title`, `status`, `validatedBy`, `validatedAt`, `evidence`, `whenToUse`, `expectedOutput`, `verify` (lista de puntos) y `text` (texto exacto que se copia). El botón «Copiar prompt» copia únicamente `text`, sin título, metadatos, datos de sesión ni apertura de Prudencia.ai. Si el portapapeles falla, se muestra el texto completo seleccionable en la tarjeta y se anuncia el fallo. No se ejecuta IA ni se personaliza el prompt con datos del caso.
+Cada plantilla tiene: `id`, `process`, `version`, `title`, `status`, `validatedBy`, `validatedAt`, `evidence`, `whenToUse`, `expectedOutput`, `verify` (lista de puntos) y `text` (texto exacto que se copia). El botón «Copiar prompt» (en P7, «Copiar prompt de lista de verificación») copia únicamente `text`, sin título, metadatos, datos de sesión ni apertura de Prudencia.ai. Si el portapapeles falla, se muestra el texto completo seleccionable en la tarjeta y se anuncia el fallo. No se ejecuta IA ni se personaliza el prompt con datos del caso.
 
 **Estado actual:** las cinco plantillas están en `status: 'respaldo'` con `validatedBy`, `validatedAt` y `evidence` nulos. La interfaz las etiqueta «Versión de respaldo» y «Pendiente de validar en Prudencia.ai». Los textos base están en el Anexo A de `openspec/changes/construir-hub-aplicaciones/design.md`.
 
@@ -127,7 +143,7 @@ Cada plantilla tiene: `id`, `process`, `version`, `title`, `status`, `validatedB
 Por cada plantilla, con el caso ficticio y el entorno real de Prudencia.ai:
 
 1. Ejecutar el texto tal como está en `content.js`, sin añadir instrucciones externas.
-2. Guardar la evidencia en `docs/evidencia-prompts/` (fecha, responsable, versión de la plantilla, expediente de prueba, salida obtenida y verificación de que no inventa datos ni omite citas).
+2. Guardar la evidencia en `docs/evidencia-prompts/` (fecha, responsable, versión de la plantilla, expediente de prueba, salida obtenida y verificación de que no inventa datos ni omite citas). El archivo `docs/evidencia-prompts/LEEME.md` es solo una marca de la carpeta y no constituye evidencia.
 3. Revisar que la salida cumpla `expectedOutput` y que los puntos de `verify` sean comprobables.
 4. Si se ajusta el texto, incrementar `version` y repetir la prueba.
 5. Registrar en `docs/validacion-prompts.md`: `id`, `version`, `validatedBy`, `validatedAt` (ISO 8601) y `evidence` (ruta o identificador del archivo de evidencia).
@@ -144,8 +160,8 @@ En la etapa 3, sección «Control de calidad de entrega», visible solo para el 
 - Frase de alcance: «Verificación manual del Asistente Legal. El portal no comprueba documentos ni envía el expediente.»
 - Tres casillas manuales:
   1. «Citas verificadas contra los recaudos originales»
-  2. «Formato institucional y campos obligatorios completos»
-  3. «Índice Maestro actualizado y coherente con los archivos»
+  2. «Formato DOCX/PDF preservado»
+  3. «Archivo registrado en el Índice Maestro»
 - Estado inicial: todas pendientes. El control «Marcar como listo para abogado» está `aria-disabled` mientras falte alguna casilla e indica cuántas faltan; al activarlo sin las tres casillas no ocurre nada y se anuncia el motivo.
 - Con las tres casillas marcadas, «Marcar como listo para abogado» habilita la marca, actualiza la píldora de P7 a «Listo para abogado», el contador de la etapa 3 y la región en vivo. El estado de P7 deriva de esta marca; no existe una bandera separada de P7.
 - Desmarcar cualquier casilla revoca automáticamente la marca; «Revocar marca» la retira sin cambiar las casillas. Marcar procesos P1–P6 no afecta la checklist.

@@ -86,7 +86,7 @@ test.describe('Asistente de nomenclatura', () => {
       expect(describedBy).toContain(id + '-error');
     }
     await expect(page.locator('.naming-registry')).toHaveText(
-      'El código se consolida al registrarlo en el formulario de admisión de CryptPad.'
+      'El código de caso oficial se genera en Prudencia.ai y se consolida en el formulario de admisión de CryptPad.'
     );
     await expect(page.locator('.naming-root-note')).toHaveText('Referencia para CryptPad; el portal no crea carpetas.');
   });
