@@ -20,6 +20,6 @@ window.MAX_HUB_CONFIG = {
   indice: "https://cryptpad.fr/drive/#/2/drive/edit/j28rfECxFLRcInUwgOE6LBa4/",
   kanban: "https://cryptpad.fr/kanban/#/2/kanban/edit/emqevcE9i6uu5s6zQrtpQMt1/",
   calendario: "https://cryptpad.fr/calendar/#",
-  borradores: "",
+  borradores: "https://cryptpad.fr/drive/#/2/drive/edit/g6bOPY4eiKxxpX1dpWHsr8pP/",
   prudencia: "https://prudencia.ai/backoffice/expedientes"
 };
