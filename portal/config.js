@@ -15,11 +15,11 @@
  * - prudencia: espacio de trabajo en Prudencia.ai (P1–P4 y P7).
  */
 window.MAX_HUB_CONFIG = {
-  formulario: "",
-  carpeta: "",
-  indice: "",
-  kanban: "",
-  calendario: "",
+  formulario: "https://cryptpad.fr/form/#/3/form/edit/6b5d2eafe0277668826eae2e5f9712aa/",
+  carpeta: "https://cryptpad.fr/drive/#/2/drive/edit/1aw6ToiNXtsCbEyvXfDWODY5/",
+  indice: "https://cryptpad.fr/drive/#/2/drive/edit/j28rfECxFLRcInUwgOE6LBa4/",
+  kanban: "https://cryptpad.fr/kanban/#/2/kanban/edit/emqevcE9i6uu5s6zQrtpQMt1/",
+  calendario: "https://cryptpad.fr/calendar/#",
   borradores: "",
-  prudencia: ""
+  prudencia: "https://prudencia.ai/backoffice/expedientes"
 };
