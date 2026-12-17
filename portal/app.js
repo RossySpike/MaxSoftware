@@ -182,13 +182,11 @@
       '</div>' +
       '<div class="header-actions">';
     if (options.showCase) {
-      var code = options.caseCode;
-      html += '<div class="case-header" role="group" aria-label="Caso de trabajo">' +
-        '<span class="case-label">Caso de trabajo:</span> ' +
-        '<strong class="case-code" id="case-code">' + escapeHtml(code || 'Sin código de caso') + '</strong>' +
-        '<button type="button" class="btn btn-secondary btn-small" id="generate-code-btn"' + (code ? ' hidden' : '') + '>Generar código de caso</button>' +
-        '</div>';
-    }
+  html += '<div class="case-header" role="group" aria-label="Caso de trabajo">' +
+  '<span class="case-label">Caso de trabajo:</span> ' +
+  '<strong class="case-code" id="case-code">' + escapeHtml(options.caseCode || 'Sin código de caso') + '</strong>' +
+  '</div>';
+}
     if (options.showChange) {
       html += '<button type="button" class="btn btn-secondary" id="change-profile-btn">Cambiar de perfil</button>';
     }
@@ -763,11 +761,6 @@
     var code = Core.getCaseCode(state.asistente.naming);
     var codeEl = document.getElementById('case-code');
     if (codeEl) codeEl.textContent = code || 'Sin código de caso';
-    var button = document.getElementById('generate-code-btn');
-    if (button) {
-      if (code) button.hidden = true;
-      else button.hidden = false;
-    }
   }
 
   function refreshNamingUI() {

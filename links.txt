@@ -1,0 +1,7 @@
+form cliente (rellenar): https://cryptpad.fr/form/#/2/form/view/IuAU94HahwXQgJPqHZstKDG14f-vcw+eI4ZlzAc0wKA/
+form cliente (autor): https://cryptpad.fr/form/#/2/form/edit/11SL9sXKk36vCL8qERz-YdXQ/
+bufetes: https://cryptpad.fr/teams/
+expedientes (prudencia): https://prudencia.ai/backoffice/expedientes
+promptear (prudencia): https://prudencia.ai/backoffice/copilot
+calendario: https://cryptpad.fr/calendar/#
+kanban (ver y editar): https://cryptpad.fr/kanban/#/2/kanban/edit/emqevcE9i6uu5s6zQrtpQMt1/
